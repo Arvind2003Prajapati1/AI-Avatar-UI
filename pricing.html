@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing | GenAI AI Video Creator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="homepage bg-[#07111f] text-white font-sans overflow-x-hidden">
+
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-6 glass">
+        <div class="container max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-gradient-to-br from-cyan-400 to-indigo-500 rounded-2xl flex items-center justify-center shadow-lg shadow-cyan-500/20">
+                    <i class="fas fa-bolt text-white text-lg"></i>
+                </div>
+                <span class="text-2xl font-bold tracking-tight">Gen<span class="text-cyan-300">AI</span></span>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-8 text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-300">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="how-it-works.html" class="nav-link">How it Works</a>
+                <a href="pricing.html" class="nav-link active">Pricing</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="login.html" class="home-btn-secondary home-btn-nav">Login</a>
+                <a href="demo.html" class="home-btn-primary home-btn-nav">Start Building</a>
+            </div>
+
+            <button id="menu-btn" aria-label="Open navigation menu" class="lg:hidden text-2xl text-white outline-none">
+                <i class="fas fa-bars-staggered"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-[#07111f] flex flex-col items-center justify-center space-y-8 text-xl font-extrabold uppercase p-10 tracking-[0.24em]">
+        <button id="close-btn" aria-label="Close navigation menu" class="absolute top-8 right-8 text-4xl text-slate-500">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="how-it-works.html">How it Works</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html">Contact</a>
+        <a href="demo.html" class="home-btn-primary">Start Building</a>
+        <a href="login.html" class="home-btn-secondary">Login</a>
+    </div>
+
+    <header class="pt-44 pb-20 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(34,211,238,0.10),_transparent_38%),radial-gradient(circle_at_80%_20%,_rgba(99,102,241,0.15),_transparent_30%)]"></div>
+        <div class="container max-w-7xl mx-auto px-6 relative z-10">
+            <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+                <p class="text-[11px] uppercase tracking-[0.28em] text-cyan-300 font-semibold mb-5">Pricing</p>
+                <h1 class="text-4xl md:text-6xl font-display font-extrabold leading-tight">Simple plans for creators, teams and large deployments.</h1>
+                <p class="text-slate-400 text-base md:text-lg max-w-3xl mx-auto mt-6 leading-relaxed">This version is cleaner and more focused. Plans are easier to compare, the layout is lighter, and the page works better across mobile and desktop.</p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mt-12" data-aos="fade-up" data-aos-delay="120">
+                <span id="monthly-label" class="text-sm font-bold text-white uppercase tracking-widest">Monthly</span>
+                <button id="pricing-toggle" class="w-14 h-8 bg-indigo-500 rounded-full p-1 relative transition duration-500">
+                    <span id="toggle-slider" class="w-6 h-6 bg-white rounded-full block absolute left-1 top-1 transition-transform duration-500"></span>
+                </button>
+                <div class="flex items-center gap-3">
+                    <span id="yearly-label" class="text-sm font-bold text-slate-500 uppercase tracking-widest">Yearly</span>
+                    <span class="bg-cyan-400/10 text-cyan-300 text-[10px] px-3 py-1 rounded-full font-extrabold uppercase tracking-widest leading-none">Save 35%</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- PRICING CARDS -->
+    <section class="pb-24">
+        <div class="container max-w-7xl mx-auto px-6">
+            <div class="grid gap-6 xl:grid-cols-4 md:grid-cols-2">
+                <article class="glass-card rounded-[2rem] p-7 md:p-8 flex flex-col" data-aos="fade-up">
+                    <div class="flex items-center justify-between mb-8">
+                        <div>
+                            <p class="text-[11px] uppercase tracking-[0.24em] text-slate-500 font-semibold">Starter</p>
+                            <h3 class="text-2xl font-bold mt-3">For testing the platform</h3>
+                        </div>
+                        <div class="w-14 h-14 rounded-2xl bg-slate-500/10 text-slate-300 flex items-center justify-center text-xl"><i class="fas fa-seedling"></i></div>
+                    </div>
+                    <div class="mb-8">
+                        <span class="monthly-price text-5xl font-display font-extrabold">$0</span>
+                        <span class="yearly-price hidden text-5xl font-display font-extrabold">$0</span>
+                        <span class="text-slate-500 text-sm ml-2">/ month</span>
+                    </div>
+                    <ul class="space-y-4 text-slate-300 text-sm leading-7 mb-10">
+                        <li>5 AI videos per month</li>
+                        <li>Standard voices</li>
+                        <li>720p output</li>
+                        <li>Watermark included</li>
+                    </ul>
+                    <a href="signup.html" class="btn-glass text-center py-4 mt-auto">Start Free</a>
+                </article>
+
+                <article class="glass-card rounded-[2rem] p-7 md:p-8 flex flex-col" data-aos="fade-up" data-aos-delay="80">
+                    <div class="flex items-center justify-between mb-8">
+                        <div>
+                            <p class="text-[11px] uppercase tracking-[0.24em] text-purple-300 font-semibold">Creator</p>
+                            <h3 class="text-2xl font-bold mt-3">For solo content production</h3>
+                        </div>
+                        <div class="w-14 h-14 rounded-2xl bg-purple-500/10 text-purple-300 flex items-center justify-center text-xl"><i class="fas fa-wand-magic-sparkles"></i></div>
+                    </div>
+                    <div class="mb-8">
+                        <span class="monthly-price text-5xl font-display font-extrabold">$19</span>
+                        <span class="yearly-price hidden text-5xl font-display font-extrabold">$15</span>
+                        <span class="text-slate-500 text-sm ml-2">/ month</span>
+                    </div>
+                    <ul class="space-y-4 text-slate-300 text-sm leading-7 mb-10">
+                        <li>20 AI videos per month</li>
+                        <li>Premium voices and emotions</li>
+                        <li>1080p export</li>
+                        <li>No watermark</li>
+                        <li>1 custom avatar</li>
+                    </ul>
+                    <a href="signup.html" class="btn-premium text-center py-4 mt-auto">Choose Creator</a>
+                </article>
+
+                <article class="rounded-[2rem] p-7 md:p-8 flex flex-col border border-cyan-300/20 bg-gradient-to-br from-cyan-400/10 via-indigo-500/10 to-transparent shadow-[0_0_0_1px_rgba(255,255,255,0.04)]" data-aos="fade-up" data-aos-delay="160">
+                    <div class="flex items-center justify-between mb-6">
+                        <span class="text-[10px] uppercase tracking-[0.24em] bg-cyan-300 text-[#07111f] font-extrabold px-3 py-2 rounded-full">Most Popular</span>
+                        <div class="w-14 h-14 rounded-2xl bg-cyan-400/10 text-cyan-300 flex items-center justify-center text-xl"><i class="fas fa-crown"></i></div>
+                    </div>
+                    <div class="mb-8">
+                        <p class="text-[11px] uppercase tracking-[0.24em] text-cyan-300 font-semibold">Professional</p>
+                        <h3 class="text-2xl font-bold mt-3">For business-ready production</h3>
+                    </div>
+                    <div class="mb-8">
+                        <span class="monthly-price text-5xl font-display font-extrabold">$49</span>
+                        <span class="yearly-price hidden text-5xl font-display font-extrabold">$38</span>
+                        <span class="text-slate-400 text-sm ml-2">/ month</span>
+                    </div>
+                    <ul class="space-y-4 text-slate-200 text-sm leading-7 mb-10">
+                        <li>50 AI videos per month</li>
+                        <li>Premium TTS stack</li>
+                        <li>4K rendering</li>
+                        <li>API access</li>
+                        <li>5 custom avatars</li>
+                        <li>Priority support</li>
+                    </ul>
+                    <a href="signup.html" class="home-btn-primary text-center py-4 mt-auto">Go Professional</a>
+                </article>
+
+                <article class="glass-card rounded-[2rem] p-7 md:p-8 flex flex-col" data-aos="fade-up" data-aos-delay="240">
+                    <div class="flex items-center justify-between mb-8">
+                        <div>
+                            <p class="text-[11px] uppercase tracking-[0.24em] text-cyan-300 font-semibold">Enterprise</p>
+                            <h3 class="text-2xl font-bold mt-3">For teams at scale</h3>
+                        </div>
+                        <div class="w-14 h-14 rounded-2xl bg-cyan-500/10 text-cyan-300 flex items-center justify-center text-xl"><i class="fas fa-building"></i></div>
+                    </div>
+                    <div class="mb-8">
+                        <span class="text-5xl font-display font-extrabold">Custom</span>
+                    </div>
+                    <ul class="space-y-4 text-slate-300 text-sm leading-7 mb-10">
+                        <li>Unlimited rendering</li>
+                        <li>Dedicated infrastructure</li>
+                        <li>Private cloud deployment</li>
+                        <li>Custom voice training</li>
+                        <li>White-label support</li>
+                    </ul>
+                    <a href="contact.html" class="btn-glass text-center py-4 mt-auto">Talk To Sales</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="pb-24">
+        <div class="container max-w-7xl mx-auto px-6">
+            <div class="grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
+                <div class="glass p-8 md:p-10 rounded-[2rem]" data-aos="fade-up">
+                    <p class="text-[11px] uppercase tracking-[0.28em] text-cyan-300 font-semibold mb-4">Billing Model</p>
+                    <h2 class="text-3xl md:text-5xl font-display font-extrabold mb-5">Built around subscription plus optional API usage.</h2>
+                    <p class="text-slate-400 leading-relaxed">The structure follows your project idea: subscription-based plans, monthly and yearly billing, and API support for automated production workflows.</p>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div class="glass-card p-6 rounded-[1.5rem]" data-aos="fade-up">
+                        <h3 class="font-bold mb-3">What changes by plan</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Video limits, resolution, voice quality, API access and custom avatar support.</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-[1.5rem]" data-aos="fade-up" data-aos-delay="80">
+                        <h3 class="font-bold mb-3">Expected outcome</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Faster video generation, scalable production and a monetization-ready web app.</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-[1.5rem]" data-aos="fade-up" data-aos-delay="160">
+                        <h3 class="font-bold mb-3">Best for creators</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Creator plan works well for regular content output without enterprise complexity.</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-[1.5rem]" data-aos="fade-up" data-aos-delay="240">
+                        <h3 class="font-bold mb-3">Best for teams</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Professional and Enterprise are stronger for automation, collaboration and scale.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="pb-24">
+        <div class="container max-w-6xl mx-auto px-6">
+            <div class="glass rounded-[2rem] p-8 md:p-12 text-center" data-aos="fade-up">
+                <p class="text-[11px] uppercase tracking-[0.28em] text-cyan-300 font-semibold mb-4">Launch Faster</p>
+                <h2 class="text-3xl md:text-5xl font-display font-extrabold mb-6">Pick a plan and start building without the clutter.</h2>
+                <p class="text-slate-400 max-w-2xl mx-auto leading-relaxed mb-8">This version keeps the page focused on the offer itself instead of extra popups and long FAQ blocks.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="signup.html" class="home-btn-primary">Create Account</a>
+                    <a href="contact.html" class="home-btn-secondary">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="pt-20 pb-12 border-t border-white/5 bg-[#050c16]">
+        <div class="container max-w-7xl mx-auto px-6">
+            <div class="grid gap-12 lg:grid-cols-[1.1fr_0.6fr_0.6fr_0.9fr] mb-16">
+                <div>
+                    <a href="index.html" class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-cyan-500/20">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <span class="text-2xl font-bold tracking-tight">Gen<span class="text-cyan-300">AI</span></span>
+                    </a>
+                    <p class="text-slate-400 max-w-md leading-relaxed">
+                        Premium AI avatar infrastructure for product launches, outbound campaigns and modern training systems.
+                    </p>
+                    <div class="flex gap-3 mt-6">
+                        <a href="#" aria-label="Twitter" class="home-social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn" class="home-social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram" class="home-social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h5 class="home-footer-title">Platform</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="index.html" class="hover:text-cyan-300 transition">Overview</a></li>
+                        <li><a href="features.html" class="hover:text-cyan-300 transition">Feature Stack</a></li>
+                        <li><a href="pricing.html" class="hover:text-cyan-300 transition">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="home-footer-title">Resources</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="how-it-works.html" class="hover:text-cyan-300 transition">Workflow</a></li>
+                        <li><a href="demo.html" class="hover:text-cyan-300 transition">Live Demo</a></li>
+                        <li><a href="contact.html" class="hover:text-cyan-300 transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="home-footer-card">
+                    <h5 class="home-footer-title">Weekly Product Notes</h5>
+                    <p class="text-slate-400 text-sm leading-relaxed mt-3">
+                        Get updates on new avatar flows, automation layers and shipping improvements.
+                    </p>
+                    <form class="relative mt-6">
+                        <input type="email" placeholder="Your email"
+                            class="w-full bg-white/5 border border-white/10 rounded-full py-4 pl-5 pr-14 text-sm focus:outline-none focus:border-cyan-400/50 transition">
+                        <button aria-label="Submit email"
+                            class="absolute right-2 top-2 w-10 h-10 rounded-full bg-gradient-to-r from-cyan-400 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-cyan-500/20">
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row gap-4 md:items-center md:justify-between text-xs uppercase tracking-[0.28em] text-slate-600">
+                <p>&copy; 2026 GenAI Avatar Studio</p>
+                <p>Built for premium AI video production</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        AOS.init({ once: true });
+
+        // Pricing Toggle Functionality
+        const pricingToggle = document.getElementById('pricing-toggle');
+        const toggleSlider = document.getElementById('toggle-slider');
+        const monthlyPrices = document.querySelectorAll('.monthly-price');
+        const yearlyPrices = document.querySelectorAll('.yearly-price');
+        
+        const monthlyLabel = document.getElementById('monthly-label');
+        const yearlyLabel = document.getElementById('yearly-label');
+
+        let isYearly = false;
+
+        if (pricingToggle && toggleSlider) {
+            pricingToggle.addEventListener('click', () => {
+                isYearly = !isYearly;
+
+                if (isYearly) {
+                    toggleSlider.style.transform = 'translateX(24px)';
+                    monthlyLabel.classList.remove('text-white');
+                    monthlyLabel.classList.add('text-slate-500');
+                    yearlyLabel.classList.remove('text-slate-500');
+                    yearlyLabel.classList.add('text-white');
+                    monthlyPrices.forEach(price => price.classList.add('hidden'));
+                    yearlyPrices.forEach(price => price.classList.remove('hidden'));
+                } else {
+                    toggleSlider.style.transform = 'translateX(0)';
+                    monthlyLabel.classList.remove('text-slate-500');
+                    monthlyLabel.classList.add('text-white');
+                    yearlyLabel.classList.remove('text-white');
+                    yearlyLabel.classList.add('text-slate-500');
+                    monthlyPrices.forEach(price => price.classList.remove('hidden'));
+                    yearlyPrices.forEach(price => price.classList.add('hidden'));
+                }
+            });
+        }
+
+        // FAQ Accordion Functionality
+        const faqItems = document.querySelectorAll('.space-y-8 > div');
+        
+        faqItems.forEach(item => {
+            const icon = item.querySelector('i');
+            const answer = item.querySelector('p');
+            
+            item.addEventListener('click', () => {
+                const isOpen = !answer.classList.contains('hidden');
+                
+                // Close all other FAQs
+                faqItems.forEach(otherItem => {
+                    if (otherItem !== item) {
+                        otherItem.querySelector('p').classList.add('hidden');
+                        otherItem.querySelector('i').classList.remove('rotate-45');
+                    }
+                });
+                
+                // Toggle current FAQ
+                if (isOpen) {
+                    answer.classList.add('hidden');
+                    icon.classList.remove('rotate-45');
+                } else {
+                    answer.classList.remove('hidden');
+                    icon.classList.add('rotate-45');
+                }
+            });
+        });
+
+        // Benefits Modal Functionality
+        const benefitsData = {
+            starter: {
+                title: '🚀 Starter Plan Benefits',
+                subtitle: 'Perfect for getting started with AI video creation',
+                icon: 'fa-paper-plane',
+                color: 'from-slate-600 to-slate-700',
+                benefits: [
+                    { icon: 'fa-video', title: '5 AI Videos Monthly', description: 'Create up to 5 high-quality AI videos each month to test the platform' },
+                    { icon: 'fa-microphone', title: 'Standard Voice Library', description: 'Access to our basic voice collection with multiple accents' },
+                    { icon: 'fa-hd', title: '720p HD Export', description: 'Download your videos in crisp 720p high definition' },
+                    { icon: 'fa-play-circle', title: 'Instant Access', description: 'Start creating immediately - no credit card required' },
+                    { icon: 'fa-graduation-cap', title: 'Free Tutorials', description: 'Access to our beginner-friendly video creation tutorials' },
+                    { icon: 'fa-mobile-alt', title: 'Mobile App Access', description: 'Create and manage videos on the go with our mobile app' }
+                ],
+                cta: 'Start Creating Now',
+                ctaAction: 'signup'
+            },
+            creator: {
+                title: '🎨 Creator Plan Benefits',
+                subtitle: 'For content creators who need more power and flexibility',
+                icon: 'fa-palette',
+                color: 'from-purple-500 to-pink-500',
+                benefits: [
+                    { icon: 'fa-video', title: '20 AI Videos Monthly', description: 'Four times more videos to grow your content consistently' },
+                    { icon: 'fa-microphone-alt', title: 'Premium Voices', description: 'Access to emotional AI voices with natural expressions' },
+                    { icon: 'fa-desktop', title: '1080p Full HD', description: 'Crystal clear 1080p quality for professional content' },
+                    { icon: 'fa-ban', title: 'No Watermarks', description: 'Clean, professional videos without any branding' },
+                    { icon: 'fa-code', title: 'Basic API Access', description: 'Integrate video creation into your workflow' },
+                    { icon: 'fa-user-circle', title: 'Custom Avatar', description: 'Create one personalized AI avatar for your brand' },
+                    { icon: 'fa-chart-line', title: 'Basic Analytics', description: 'Track video performance and engagement metrics' },
+                    { icon: 'fa-palette', title: 'Advanced Templates', description: 'Access to premium video templates and styles' }
+                ],
+                cta: 'Start Creating Today',
+                ctaAction: 'signup'
+            },
+            professional: {
+                title: '👑 Professional Plan Benefits',
+                subtitle: 'The ultimate toolkit for professionals and businesses',
+                icon: 'fa-crown',
+                color: 'from-indigo-500 via-purple-500 to-pink-500',
+                benefits: [
+                    { icon: 'fa-video', title: '50 AI Videos Monthly', description: 'High-volume production capability for consistent content' },
+                    { icon: 'fa-microphone', title: 'ElevenLabs Premium Voices', description: 'Industry-leading voice synthesis with ultra-realistic quality' },
+                    { icon: 'fa-tv', title: '4K Ultra HD Rendering', description: 'Cinema-quality 4K resolution for premium content' },
+                    { icon: 'fa-users', title: '5 Custom Avatars', description: 'Build a diverse cast of branded AI avatars' },
+                    { icon: 'fa-plug', title: 'Full API Access', description: 'Complete API with webhooks and integrations' },
+                    { icon: 'fa-headset', title: 'Priority Support 24/7', description: 'Get help whenever you need it from our expert team' },
+                    { icon: 'fa-bolt', title: 'Priority Rendering', description: 'Your videos get processed faster in the queue' },
+                    { icon: 'fa-shield-alt', title: 'Advanced Security', description: 'Enterprise-grade security for your content and data' },
+                    { icon: 'fa-chart-bar', title: 'Analytics Dashboard', description: 'Detailed insights into video performance and ROI' },
+                    { icon: 'fa-magic', title: 'Advanced Editing Tools', description: 'Professional-grade editing features and effects' }
+                ],
+                cta: 'Go Professional Now',
+                ctaAction: 'signup'
+            },
+            enterprise: {
+                title: '🏢 Enterprise Plan Benefits',
+                subtitle: 'Custom solutions for large teams and organizations',
+                icon: 'fa-building',
+                color: 'from-cyan-500 to-blue-500',
+                benefits: [
+                    { icon: 'fa-infinity', title: 'Unlimited Everything', description: 'No limits on videos, rendering, or features' },
+                    { icon: 'fa-server', title: 'Dedicated GPU Clusters', description: 'Your own dedicated infrastructure for maximum performance' },
+                    { icon: 'fa-tag', title: 'White-Label Solution', description: 'Brand the platform as your own with custom domains' },
+                    { icon: 'fa-user-tie', title: 'Professional Onboarding', description: 'Dedicated onboarding team to ensure smooth implementation' },
+                    { icon: 'fa-shield-alt', title: 'SLA Guarantee', description: '99.9% uptime guarantee with service level agreements' },
+                    { icon: 'fa-users-cog', title: 'Unlimited Custom Avatars', description: 'Create as many branded avatars as you need' },
+                    { icon: 'fa-microphone-alt', title: 'Custom Voice Training', description: 'Train AI voices on your specific brand voice and accent' },
+                    { icon: 'fa-cloud', title: 'Private Cloud Deployment', description: 'Deploy on your own private cloud for maximum security' },
+                    { icon: 'fa-key', title: 'Advanced Security', description: 'SSO, 2FA, and enterprise security protocols' },
+                    { icon: 'fa-phone-alt', title: 'Dedicated Account Manager', description: 'Personal account manager for all your needs' },
+                    { icon: 'fa-code-branch', title: 'Custom Integrations', description: 'We build custom integrations with your existing tools' },
+                    { icon: 'fa-graduation-cap', title: 'Team Training Programs', description: 'Comprehensive training for your entire team' }
+                ],
+                cta: 'Contact Sales Team',
+                ctaAction: 'contact'
+            }
+        };
+
+        function showPlanBenefits(plan) {
+            const modal = document.getElementById('benefitsModal');
+            const modalBody = document.getElementById('modalBody');
+            const modalContent = document.getElementById('modalContent');
+            const data = benefitsData[plan];
+            
+            if (!data) return;
+            
+            modalBody.innerHTML = `
+                <div class="text-center mb-8">
+                    <div class="w-20 h-20 bg-gradient-to-br ${data.color} rounded-3xl flex items-center justify-center text-white mb-6 mx-auto shadow-2xl">
+                        <i class="fas ${data.icon} text-3xl"></i>
+                    </div>
+                    <h2 class="text-3xl font-display font-extrabold mb-4">${data.title}</h2>
+                    <p class="text-slate-400 text-lg">${data.subtitle}</p>
+                </div>
+                
+                <div class="space-y-6 mb-8">
+                    ${data.benefits.map((benefit, index) => `
+                        <div class="flex items-start space-x-4 p-4 rounded-2xl bg-white/5 hover:bg-white/10 transition-all duration-300" style="animation-delay: ${index * 0.1}s">
+                            <div class="w-12 h-12 bg-gradient-to-br ${data.color} rounded-2xl flex items-center justify-center text-white flex-shrink-0">
+                                <i class="fas ${benefit.icon} text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-white mb-2">${benefit.title}</h4>
+                                <p class="text-slate-400 text-sm leading-relaxed">${benefit.description}</p>
+                            </div>
+                        </div>
+                    `).join('')}
+                </div>
+                
+                <div class="text-center">
+                    <button onclick="handlePlanAction('${data.ctaAction}')" class="bg-gradient-to-r ${data.color} text-white px-8 py-4 rounded-2xl font-bold uppercase tracking-widest hover:scale-105 transition-transform shadow-xl">
+                        ${data.cta}
+                    </button>
+                    <p class="text-slate-500 text-sm mt-4">No credit card required • Cancel anytime</p>
+                </div>
+            `;
+            
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modalContent.classList.remove('scale-95', 'opacity-0');
+                modalContent.classList.add('scale-100', 'opacity-100');
+            }, 10);
+        }
+
+        function closeBenefitsModal() {
+            const modal = document.getElementById('benefitsModal');
+            const modalContent = document.getElementById('modalContent');
+            
+            modalContent.classList.remove('scale-100', 'opacity-100');
+            modalContent.classList.add('scale-95', 'opacity-0');
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        function handlePlanAction(action) {
+            if (action === 'signup') {
+                // Redirect to signup page
+                window.location.href = 'signup.html';
+            } else if (action === 'contact') {
+                // Redirect to contact page with enterprise preference
+                window.location.href = 'contact.html?plan=enterprise';
+            }
+            closeBenefitsModal();
+        }
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeBenefitsModal();
+            }
+        });
+    </script>
+</body>
+</html>

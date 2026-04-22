@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandbox Demo | GenAI AI Video Creator</title>
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="homepage bg-[#07111f] text-white font-sans overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-6 glass">
+        <div class="container max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <div
+                    class="w-11 h-11 bg-gradient-to-br from-cyan-400 to-indigo-500 rounded-2xl flex items-center justify-center shadow-lg shadow-cyan-500/20">
+                    <i class="fas fa-bolt text-white text-lg"></i>
+                </div>
+                <span class="text-2xl font-bold tracking-tight">Gen<span class="text-cyan-300">AI</span></span>
+            </a>
+
+            <div
+                class="hidden lg:flex items-center gap-8 text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-300">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="how-it-works.html" class="nav-link">How it Works</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="demo.html" class="nav-link active">Demo</a>
+                <a href="login.html" class="home-btn-secondary home-btn-nav">Login</a>
+            </div>
+
+            <button id="menu-btn" aria-label="Open navigation menu" class="lg:hidden text-2xl text-white outline-none">
+                <i class="fas fa-bars-staggered"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu"
+        class="fixed inset-0 z-[60] bg-[#07111f] flex flex-col items-center justify-center space-y-8 text-xl font-extrabold uppercase p-10 tracking-[0.24em]">
+        <button id="close-btn" aria-label="Close navigation menu"
+            class="absolute top-8 right-8 text-4xl text-slate-500">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="how-it-works.html">How it Works</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html">Contact</a>
+        <a href="demo.html" class="home-btn-primary">Start Building</a>
+        <a href="login.html" class="home-btn-secondary">Login</a>
+    </div>
+
+    <!-- DEMO HERO -->
+    <header class="pt-48 pb-24 text-center bg-indigo-500/5 relative overflow-hidden">
+        <div class="container max-w-7xl mx-auto px-6">
+            <h1 class="text-5xl lg:text-7xl font-display font-extrabold mb-8" data-aos="fade-up">Frontend <span
+                    class="text-gradient">Application Demo</span></h1>
+            <p class="text-slate-400 text-lg max-w-2xl mx-auto leading-relaxed mb-16" data-aos="fade-up"
+                data-aos-delay="100">This demo shows the exact frontend experience from your project notes: text input,
+                avatar selection, voice selection, preview, download button, and progress indicator.</p>
+        </div>
+    </header>
+
+    <!-- DEMO INTERACTION GRID -->
+    <section class="pt-12 lg:pt-20 pb-32">
+        <div class="container max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12">
+
+            <!-- Left: Configurations -->
+            <div class="glass p-6 md:p-8 lg:p-12 rounded-[2rem] lg:rounded-[3rem] border-white/5 shadow-2xl"
+                data-aos="fade-right">
+                <h3 class="text-xl md:text-2xl font-bold mb-10 text-white tracking-wide text-center lg:text-left">
+                    Orchestration Controls</h3>
+                <div class="space-y-10">
+                    <div>
+                        <label
+                            class="text-[10px] uppercase font-bold tracking-[0.3em] text-slate-500 block mb-4 text-center lg:text-left">Neural
+                            Avatar</label>
+                        <div class="grid grid-cols-4 gap-4 avatar-selection">
+                            <button data-avatar="avatar-1"
+                                class="avatar-btn w-full aspect-square border-2 border-indigo-500 rounded-2xl overflow-hidden transition scale-105 shadow-xl shadow-indigo-500/20"><img
+                                    src="images/avatar-1.svg"
+                                    class="w-full h-full object-cover transition transform hover:scale-110" /></button>
+                            <button data-avatar="avatar-2"
+                                class="avatar-btn w-full aspect-square border-2 border-transparent hover:border-indigo-500/30 rounded-2xl overflow-hidden transition"><img
+                                    src="images/avatar-2.svg"
+                                    class="w-full h-full object-cover transition transform hover:scale-110" /></button>
+                            <button data-avatar="avatar-3"
+                                class="avatar-btn w-full aspect-square border-2 border-transparent hover:border-indigo-500/30 rounded-2xl overflow-hidden transition"><img
+                                    src="images/avatar-3.svg"
+                                    class="w-full h-full object-cover transition transform hover:scale-110" /></button>
+                            <button data-avatar="avatar-4"
+                                class="avatar-btn w-full aspect-square border-2 border-transparent hover:border-indigo-500/30 rounded-2xl overflow-hidden transition"><img
+                                    src="images/avatar-4.svg"
+                                    class="w-full h-full object-cover transition transform hover:scale-110" /></button>
+                        </div>
+                    </div>
+
+                    <!-- Input Mode Selector -->
+                    <div>
+                        <label
+                            class="text-[10px] uppercase font-bold tracking-[0.3em] text-slate-500 block mb-4 text-center lg:text-left">Input
+                            Method</label>
+                        <div class="flex flex-wrap justify-center lg:justify-start gap-3 md:gap-4 mb-6">
+                            <button
+                                class="mode-btn active px-6 py-2 rounded-full border border-white/10 text-xs font-bold uppercase tracking-widest hover:bg-white/5 transition"
+                                data-mode="text">Text Script</button>
+                            <button
+                                class="mode-btn px-6 py-2 rounded-full border border-white/10 text-xs font-bold uppercase tracking-widest hover:bg-white/5 transition"
+                                data-mode="pdf">PDF Upload</button>
+                            <button
+                                class="mode-btn px-6 py-2 rounded-full border border-white/10 text-xs font-bold uppercase tracking-widest hover:bg-white/5 transition"
+                                data-mode="topic">Topic Idea</button>
+                        </div>
+                    </div>
+
+                    <!-- Script Input -->
+                    <div id="input-container-text" class="input-mode-container">
+                        <label
+                            class="text-[10px] uppercase font-bold tracking-[0.3em] text-slate-500 block mb-4 text-center lg:text-left">Script
+                            Input</label>
+                        <textarea id="script-input"
+                            class="w-full bg-white/5 border border-white/10 rounded-2xl p-6 text-sm focus:outline-none focus:border-indigo-500/50 transition h-40 font-medium placeholder-slate-700"
+                            placeholder="Type the context or script here for the AI to deliver..."></textarea>
+                    </div>
+
+                    <!-- PDF Upload Input (Hidden by default) -->
+                    <div id="input-container-pdf" class="input-mode-container hidden">
+                        <label class="text-[10px] uppercase font-bold tracking-[0.3em] text-slate-500 block mb-4">PDF
+                            Document</label>
+                        <div class="w-full bg-white/5 border border-dashed border-white/20 rounded-2xl p-10 text-center transition hover:border-indigo-500/50 cursor-pointer group"
+                            onclick="document.getElementById('pdf-file').click()">
+                            <input type="file" id="pdf-file" class="hidden" accept=".pdf">
+                            <div class="mb-4 text-slate-500 group-hover:text-indigo-400 transition">
+                                <i class="fas fa-file-pdf text-4xl"></i>
+                            </div>
+                            <p class="text-sm font-medium text-slate-400" id="pdf-filename">Drop your PDF here or click
+                                to browse</p>
+                        </div>
+                    </div>
+
+                    <!-- Topic Input (Hidden by default) -->
+                    <div id="input-container-topic" class="input-mode-container hidden">
+                        <label class="text-[10px] uppercase font-bold tracking-[0.3em] text-slate-500 block mb-4">Topic
+                            Idea</label>
+                        <input type="text" id="topic-input"
+                            class="w-full bg-white/5 border border-white/10 rounded-2xl p-6 text-sm focus:outline-none focus:border-indigo-500/50 transition font-medium placeholder-slate-700"
+                            placeholder="Enter a topic (e.g. 'Benefits of AI in healthcare')...">
+                    </div>
+                    <div>
+                        <label
+                            class="text-[10px] uppercase font-bold tracking-[0.3em] text-slate-500 block mb-4 text-center lg:text-left">Voice
+                            Synthesis Profile</label>
+                        <select
+                            class="w-full bg-white/5 border border-white/10 rounded-2xl py-4 px-6 text-sm focus:outline-none focus:border-indigo-500/50 transition appearance-none cursor-pointer text-slate-300 font-bold tracking-wider">
+                            <option class="bg-[#0b0f1a]">Sovereign Professional (Male)</option>
+                            <option class="bg-[#0b0f1a]">Dynamic Authoritative (Female)</option>
+                            <option class="bg-[#0b0f1a]">Fluid Conversational (Neutral)</option>
+                            <option class="bg-[#0b0f1a]">Elite Visionary (Male)</option>
+                        </select>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <!-- Emotion Selector -->
+                        <div>
+                            <label
+                                class="text-[10px] uppercase font-bold tracking-[0.3em] text-slate-500 block mb-4 text-center lg:text-left">Emotion</label>
+                            <div class="relative">
+                                <select
+                                    class="w-full bg-white/5 border border-white/10 rounded-2xl py-4 px-6 text-sm focus:outline-none focus:border-indigo-500/50 transition appearance-none cursor-pointer text-amber-300 font-bold tracking-wider relative z-10">
+                                    <option class="bg-[#0b0f1a]">Friendly</option>
+                                    <option class="bg-[#0b0f1a]">Professional</option>
+                                    <option class="bg-[#0b0f1a]">Excited</option>
+                                    <option class="bg-[#0b0f1a]">Serious</option>
+                                </select>
+                                <i
+                                    class="fa-solid fa-chevron-down absolute right-5 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none"></i>
+                            </div>
+                        </div>
+
+                        <!-- Background Selector -->
+                        <div>
+                            <label
+                                class="text-[10px] uppercase font-bold tracking-[0.3em] text-slate-500 block mb-4 text-center lg:text-left">Background</label>
+                            <div class="relative">
+                                <select
+                                    class="w-full bg-white/5 border border-white/10 rounded-2xl py-4 px-6 text-sm focus:outline-none focus:border-indigo-500/50 transition appearance-none cursor-pointer text-cyan-300 font-bold tracking-wider relative z-10">
+                                    <option class="bg-[#0b0f1a]">Office Blur</option>
+                                    <option class="bg-[#0b0f1a]">Clean Studio</option>
+                                    <option class="bg-[#0b0f1a]">Greenscreen</option>
+                                    <option class="bg-[#0b0f1a]">Custom Upload</option>
+                                </select>
+                                <i
+                                    class="fa-solid fa-chevron-down absolute right-5 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Watermark Toggle -->
+                    <div
+                        class="flex justify-between items-center rounded-2xl bg-white/5 border border-white/10 p-5 mt-2 transition hover:bg-white/10">
+                        <div class="flex items-center gap-4">
+                            <div
+                                class="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-copyright"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-white">Include Watermark</p>
+                                <p class="text-[10px] text-slate-400 mt-1 uppercase tracking-widest px-0">Overlay brand
+                                    logo</p>
+                            </div>
+                        </div>
+                        <!-- Toggle Switch -->
+                        <div id="watermark-toggle"
+                            class="w-12 h-6 bg-emerald-500 rounded-full cursor-pointer shadow-[0_0_10px_rgba(16,185,129,0.3)] transition-colors duration-300 flex items-center px-1"
+                            data-state="on">
+                            <div id="watermark-knob"
+                                class="w-4 h-4 rounded-full bg-white shadow-sm transition-transform duration-300 translate-x-6">
+                            </div>
+                        </div>
+                    </div>
+                    <button id="generate-btn"
+                        class="btn-premium w-full py-6 text-xl tracking-[0.3em] font-extrabold uppercase shadow-3xl">Generate
+                        AI Video</button>
+                </div>
+            </div>
+
+            <!-- Right: Rendering Context -->
+            <div data-aos="fade-left" class="lg:sticky lg:top-24 h-max pb-12">
+                <div id="render-viewport"
+                    class="glass w-full aspect-video rounded-[3rem] border-white/5 flex items-center justify-center relative overflow-hidden group shadow-3xl bg-black/40">
+
+                    <!-- INITIAL STATE -->
+                    <div id="demo-initial" class="text-center p-10 transition duration-500">
+                        <div
+                            class="w-24 h-24 bg-white/5 rounded-full flex items-center justify-center mx-auto mb-8 border border-white/10 group-hover:scale-110 transition duration-700 text-indigo-400 opacity-60">
+                            <i class="fas fa-video-slash text-4xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-4">Awaiting Signal</h4>
+                        <p class="text-slate-500 text-xs tracking-widest uppercase font-bold">Initiate generate command
+                            on the left</p>
+                    </div>
+
+                    <!-- LOADING STATE -->
+                    <div id="demo-loading" class="hidden text-center transition duration-500 animate-pulse px-6">
+                        <div class="loading-ring mx-auto mb-10"></div>
+                        <h4 class="text-xl md:text-2xl font-display font-extrabold mb-4 tracking-wider uppercase">
+                            Orchestrating G5
+                            Cluster</h4>
+                        <p class="text-indigo-400 text-[10px] md:text-xs tracking-[0.4em] font-bold">Stabilizing
+                            Lip-Sync Fidelity...
+                        </p>
+                    </div>
+
+                    <!-- SUCCESS STATE -->
+                    <div id="demo-success"
+                        class="hidden text-center p-0 transition duration-700 w-full h-full flex flex-col items-center justify-center bg-black">
+                        <div class="relative w-full h-full group/video">
+                            <!-- Mock Video Preview -->
+                            <div class="absolute inset-0 flex items-center justify-center bg-slate-900 overflow-hidden">
+                                <img src="images/hero.png"
+                                    class="w-full h-full object-cover opacity-40 blur-sm scale-110"
+                                    alt="Video thumbnail">
+                                <div
+                                    class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent">
+                                </div>
+                                <div class="relative z-10 flex flex-col items-center">
+                                    <div
+                                        class="w-20 h-20 bg-indigo-500 rounded-full flex items-center justify-center text-white text-3xl mb-4 shadow-2xl shadow-indigo-500/50 hover:scale-110 transition cursor-pointer">
+                                        <i class="fas fa-play ml-1"></i>
+                                    </div>
+                                    <p class="text-white font-bold tracking-widest uppercase text-xs">Preview Rendered
+                                        Video</p>
+                                </div>
+                            </div>
+
+                            <!-- Floating Controls -->
+                            <div class="absolute bottom-6 left-6 right-6 flex items-center justify-between z-20">
+                                <div class="flex items-center gap-4">
+                                    <button
+                                        class="w-10 h-10 rounded-full glass flex items-center justify-center text-white hover:bg-white/20 transition">
+                                        <i class="fas fa-undo"></i>
+                                    </button>
+                                    <div
+                                        class="px-4 py-2 rounded-full glass text-[10px] font-bold uppercase tracking-widest text-emerald-400 border border-emerald-400/30">
+                                        4K High-Res Ready
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <button
+                                        class="btn-premium px-8 py-3 text-[10px] uppercase tracking-widest font-extrabold flex items-center">
+                                        <i class="fas fa-download mr-2"></i> Export MP4
+                                    </button>
+                                    <button onclick="window.location.reload()"
+                                        class="w-10 h-10 rounded-full glass flex items-center justify-center text-white hover:bg-white/20 transition">
+                                        <i class="fas fa-redo-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stats Footer -->
+                <div class="mt-8 md:mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4 md:gap-6">
+                    <div class="glass p-4 md:p-6 rounded-2xl md:rounded-3xl border-white/5 text-center">
+                        <p
+                            class="text-[8px] md:text-[9px] uppercase font-bold text-slate-500 tracking-[0.3em] mb-2 leading-none">
+                            GPU
+                            Latency</p>
+                        <p class="text-lg md:text-xl font-bold text-indigo-400">12.4ms</p>
+                    </div>
+                    <div class="glass p-4 md:p-6 rounded-2xl md:rounded-3xl border-white/5 text-center">
+                        <p
+                            class="text-[8px] md:text-[9px] uppercase font-bold text-slate-500 tracking-[0.3em] mb-2 leading-none">
+                            Lip-Sync</p>
+                        <p class="text-lg md:text-xl font-bold text-cyan-400">99.8%</p>
+                    </div>
+                    <div class="glass p-4 md:p-6 rounded-2xl md:rounded-3xl border-white/5 text-center">
+                        <p
+                            class="text-[8px] md:text-[9px] uppercase font-bold text-slate-500 tracking-[0.3em] mb-2 leading-none">
+                            Sample Rate</p>
+                        <p class="text-lg md:text-xl font-bold text-purple-400">48kHz</p>
+                    </div>
+                </div>
+
+                <!-- Live Orchestration Logs & Deploy -->
+                <div class="mt-6 grid gap-6">
+                    <div class="glass p-6 rounded-3xl border-white/5 relative overflow-hidden bg-black/40">
+                        <div class="flex items-center justify-between mb-4 border-b border-white/10 pb-4">
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-server text-[#4ade80]"></i>
+                                <span class="text-[10px] uppercase font-bold tracking-[0.2em] text-slate-400">Node
+                                    Telemetry</span>
+                            </div>
+                            <span class="flex h-2 w-2 relative">
+                                <span
+                                    class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                                <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                            </span>
+                        </div>
+                        <div id="telemetry-logs"
+                            class="font-mono text-[11px] leading-relaxed text-slate-500 space-y-3 h-32 overflow-y-auto pr-2 custom-scrollbar">
+                            <p class="pl-3 border-l-2 border-cyan-400/50"><span
+                                    class="text-cyan-400 font-bold">[sys]</span> <span class="text-slate-300">Target
+                                    cluster G5 active in US-East-1.</span></p>
+                            <p class="pl-3 border-l-2 border-slate-700"><span
+                                    class="text-slate-400 font-bold">[mem]</span> <span
+                                    class="text-slate-400">Pre-allocating VRAM buffers for lip-sync model...</span></p>
+                            <p id="telemetry-waiting" class="pl-3 border-l-2 border-emerald-500"><span
+                                    class="text-emerald-400 font-bold animate-pulse">_</span> <span
+                                    class="text-slate-200">Awaiting user generation trigger</span></p>
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <button id="btn-studio-assets"
+                            class="glass p-4 rounded-2xl border border-white/5 flex items-center justify-center gap-3 hover:bg-fuchsia-500/20 transition group text-slate-400 hover:text-fuchsia-300">
+                            <i class="fa-solid fa-clapperboard text-lg transition"></i>
+                            <span class="text-[10px] font-bold uppercase tracking-widest transition text-center">Studio
+                                Assets</span>
+                        </button>
+                        <button id="btn-render-history"
+                            class="glass p-4 rounded-2xl border border-white/5 flex items-center justify-center gap-3 hover:bg-sky-500/20 transition group text-slate-400 hover:text-sky-300">
+                            <i class="fa-solid fa-clock-rotate-left text-lg transition"></i>
+                            <span class="text-[10px] font-bold uppercase tracking-widest transition text-center">Render
+                                History</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="pb-24">
+        <div class="container max-w-7xl mx-auto px-6 grid lg:grid-cols-3 gap-8">
+            <div class="glass-card p-8 rounded-[2rem]" data-aos="fade-up">
+                <h3 class="text-xl font-bold mb-5">Basic UI Modules</h3>
+                <ul class="space-y-3 text-slate-300">
+                    <li>Text input area</li>
+                    <li>Avatar selection</li>
+                    <li>Voice selection</li>
+                    <li>Preview section</li>
+                    <li>Download button</li>
+                    <li>Progress indicator</li>
+                </ul>
+            </div>
+            <div class="glass-card p-8 rounded-[2rem]" data-aos="fade-up" data-aos-delay="120">
+                <h3 class="text-xl font-bold mb-5">Advanced Controls</h3>
+                <ul class="space-y-3 text-slate-300">
+                    <li>Script editor</li>
+                    <li>Emotion selector</li>
+                    <li>Background selector</li>
+                    <li>Logo watermark toggle</li>
+                </ul>
+            </div>
+            <div class="glass-card p-8 rounded-[2rem]" data-aos="fade-up" data-aos-delay="240">
+                <h3 class="text-xl font-bold mb-5">Backend Connected Actions</h3>
+                <ul class="space-y-3 text-slate-300">
+                    <li>Submit prompt to API</li>
+                    <li>Receive enhanced script</li>
+                    <li>Trigger TTS generation</li>
+                    <li>Start avatar render job</li>
+                    <li>Return final video path</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="pt-20 pb-12 border-t border-white/5 bg-[#050c16]">
+        <div class="container max-w-7xl mx-auto px-6">
+            <div class="grid gap-12 lg:grid-cols-[1.1fr_0.6fr_0.6fr_0.9fr] mb-16">
+                <div>
+                    <a href="index.html" class="flex items-center gap-3 mb-6">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-cyan-500/20">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <span class="text-2xl font-bold tracking-tight">Gen<span class="text-cyan-300">AI</span></span>
+                    </a>
+                    <p class="text-slate-400 max-w-md leading-relaxed">
+                        Premium AI avatar infrastructure for product launches, outbound campaigns and modern training
+                        systems.
+                    </p>
+                    <div class="flex gap-3 mt-6">
+                        <a href="#" aria-label="Twitter" class="home-social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn" class="home-social-link"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram" class="home-social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h5 class="home-footer-title">Platform</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="index.html" class="hover:text-cyan-300 transition">Overview</a></li>
+                        <li><a href="features.html" class="hover:text-cyan-300 transition">Feature Stack</a></li>
+                        <li><a href="pricing.html" class="hover:text-cyan-300 transition">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="home-footer-title">Resources</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="how-it-works.html" class="hover:text-cyan-300 transition">Workflow</a></li>
+                        <li><a href="demo.html" class="hover:text-cyan-300 transition">Live Demo</a></li>
+                        <li><a href="contact.html" class="hover:text-cyan-300 transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="home-footer-card">
+                    <h5 class="home-footer-title">Weekly Product Notes</h5>
+                    <p class="text-slate-400 text-sm leading-relaxed mt-3">
+                        Get updates on new avatar flows, automation layers and shipping improvements.
+                    </p>
+                    <form class="relative mt-6">
+                        <input type="email" placeholder="Your email"
+                            class="w-full bg-white/5 border border-white/10 rounded-full py-4 pl-5 pr-14 text-sm focus:outline-none focus:border-cyan-400/50 transition">
+                        <button aria-label="Submit email"
+                            class="absolute right-2 top-2 w-10 h-10 rounded-full bg-gradient-to-r from-cyan-400 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-cyan-500/20">
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div
+                class="border-t border-white/5 pt-8 flex flex-col md:flex-row gap-4 md:items-center md:justify-between text-xs uppercase tracking-[0.28em] text-slate-600">
+                <p>&copy; 2026 GenAI Avatar Studio</p>
+                <p>Built for premium AI video production</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STUDIO ASSETS MODAL -->
+    <div id="modal-studio-assets"
+        class="fixed inset-0 z-[100] hidden items-center justify-center p-6 bg-[#07111f]/90 backdrop-blur-md opacity-0 transition-opacity duration-300">
+        <div
+            class="glass p-8 rounded-[3rem] border-white/5 shadow-2xl relative z-10 w-full max-w-2xl transform scale-95 transition-transform duration-300">
+            <button
+                class="absolute top-8 right-8 text-3xl text-slate-500 hover:text-white transition modal-close">&times;</button>
+            <h3 class="text-2xl font-bold mb-8 text-white tracking-wide"><i
+                    class="fa-solid fa-clapperboard text-fuchsia-400 mr-3"></i>Studio Assets</h3>
+            <div id="studio-assets-list" class="grid grid-cols-2 gap-4">
+                <div
+                    class="group relative aspect-video rounded-2xl overflow-hidden border border-white/10 bg-white/5 cursor-pointer">
+                    <img src="images/hero.png"
+                        class="w-full h-full object-cover opacity-50 group-hover:scale-110 transition duration-500"
+                        alt="Asset">
+                    <div
+                        class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-play text-white text-2xl"></i>
+                    </div>
+                    <div
+                        class="absolute bottom-3 left-3 right-3 text-[10px] font-bold text-white uppercase tracking-widest truncate">
+                        Product_Promo_01.mp4</div>
+                </div>
+                <div
+                    class="group relative aspect-video rounded-2xl overflow-hidden border border-white/10 bg-white/5 cursor-pointer">
+                    <img src="images/hero.png"
+                        class="w-full h-full object-cover opacity-50 group-hover:scale-110 transition duration-500"
+                        alt="Asset">
+                    <div
+                        class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 group-hover:opacity-100 transition">
+                        <i class="fa-solid fa-play text-white text-2xl"></i>
+                    </div>
+                    <div
+                        class="absolute bottom-3 left-3 right-3 text-[10px] font-bold text-white uppercase tracking-widest truncate">
+                        Tutorial_Scene_A.mp4</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- RENDER HISTORY MODAL -->
+    <div id="modal-render-history"
+        class="fixed inset-0 z-[100] hidden items-center justify-center p-6 bg-[#07111f]/90 backdrop-blur-md opacity-0 transition-opacity duration-300">
+        <div
+            class="glass p-8 rounded-[3rem] border-white/5 shadow-2xl relative z-10 w-full max-w-2xl transform scale-95 transition-transform duration-300">
+            <button
+                class="absolute top-8 right-8 text-3xl text-slate-500 hover:text-white transition modal-close">&times;</button>
+            <h3 class="text-2xl font-bold mb-8 text-white tracking-wide"><i
+                    class="fa-solid fa-clock-rotate-left text-sky-400 mr-3"></i>Render History</h3>
+            <div id="render-history-list" class="space-y-4">
+                <div class="flex items-center justify-between p-4 bg-white/5 rounded-2xl border border-white/5 gap-4">
+                    <div class="flex items-center gap-4 min-w-0">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center flex-shrink-0 leading-none">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <div class="min-w-0">
+                            <p class="text-white font-bold text-sm truncate">Campaign_Lead_Gen_v1</p>
+                            <p class="text-[10px] text-slate-500 uppercase tracking-widest truncate">Completed: 2h ago
+                            </p>
+                        </div>
+                    </div>
+                    <button
+                        class="text-[10px] font-bold text-sky-400 uppercase tracking-widest hover:underline flex-shrink-0">Download</button>
+                </div>
+                <div class="flex items-center justify-between p-4 bg-white/5 rounded-2xl border border-white/5 gap-4">
+                    <div class="flex items-center gap-4 min-w-0">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center flex-shrink-0 leading-none">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <div class="min-w-0">
+                            <p class="text-white font-bold text-sm truncate">Product_Walkthrough_Final</p>
+                            <p class="text-[10px] text-slate-500 uppercase tracking-widest truncate">Completed: 5h ago
+                            </p>
+                        </div>
+                    </div>
+                    <button
+                        class="text-[10px] font-bold text-sky-400 uppercase tracking-widest hover:underline flex-shrink-0">Download</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        AOS.init({ once: true });
+    </script>
+</body>
+
+</html>

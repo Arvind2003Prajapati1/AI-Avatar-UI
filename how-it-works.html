@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How it Works | GenAI AI Video Creator</title>
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="homepage bg-[#07111f] text-white font-sans overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-6 glass">
+        <div class="container max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <div
+                    class="w-11 h-11 bg-gradient-to-br from-cyan-400 to-indigo-500 rounded-2xl flex items-center justify-center shadow-lg shadow-cyan-500/20">
+                    <i class="fas fa-bolt text-white text-lg"></i>
+                </div>
+                <span class="text-2xl font-bold tracking-tight">Gen<span class="text-cyan-300">AI</span></span>
+            </a>
+
+            <div
+                class="hidden lg:flex items-center gap-8 text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-300">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="how-it-works.html" class="nav-link active">How it Works</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="login.html" class="home-btn-secondary home-btn-nav">Login</a>
+                <a href="demo.html" class="home-btn-primary home-btn-nav">Start Building</a>
+            </div>
+
+            <button id="menu-btn" aria-label="Open navigation menu" class="lg:hidden text-2xl text-white outline-none">
+                <i class="fas fa-bars-staggered"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu"
+        class="fixed inset-0 z-[60] bg-[#07111f] flex flex-col items-center justify-center space-y-8 text-xl font-extrabold uppercase p-10 tracking-[0.24em]">
+        <button id="close-btn" aria-label="Close navigation menu"
+            class="absolute top-8 right-8 text-4xl text-slate-500">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="how-it-works.html">How it Works</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html">Contact</a>
+        <a href="demo.html" class="home-btn-primary">Start Building</a>
+        <a href="login.html" class="home-btn-secondary">Login</a>
+    </div>
+
+    <!-- PROCESS HERO -->
+    <header class="pt-44 pb-20 relative overflow-hidden">
+        <div
+            class="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(34,211,238,0.10),_transparent_40%),radial-gradient(circle_at_80%_20%,_rgba(99,102,241,0.14),_transparent_30%)]">
+        </div>
+        <div class="container max-w-7xl mx-auto px-6 relative z-10">
+            <div class="max-w-4xl mx-auto text-center" data-aos="fade-up">
+                <p class="text-[11px] uppercase tracking-[0.28em] text-cyan-300 font-semibold mb-5">How It Works</p>
+                <h1 class="text-4xl md:text-6xl font-display font-extrabold leading-tight">A simple 5-step pipeline from
+                    script input to final avatar video.</h1>
+                <p class="text-slate-400 text-base md:text-lg max-w-3xl mx-auto mt-6 leading-relaxed">This page is now
+                    focused on clarity. Each stage explains what goes in, what happens, and what comes out, without the
+                    homepage-style clutter.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center mt-10">
+                    <a href="#workflow-map" class="btn-premium px-8 py-4">View Workflow</a>
+                    <a href="demo.html" class="btn-glass px-8 py-4">Open Demo</a>
+                </div>
+            </div>
+
+            <!-- Premium Pipeline Flow -->
+            <div class="flex flex-col md:flex-row items-center justify-center gap-5 mt-16" data-aos="fade-up" data-aos-delay="120">
+                
+                <!-- Step 1: Input -->
+                <div class="glass-card card-shimmer flex-1 w-full p-6 lg:p-8 !rounded-[2rem] text-left group">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-400/10 text-cyan-300 flex items-center justify-center text-xl mb-5 border border-cyan-400/20 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-file-import"></i>
+                    </div>
+                    <p class="text-slate-500 text-xs uppercase tracking-[0.2em] font-bold mb-2">Phase 1: Input</p>
+                    <h3 class="text-[1.35rem] font-bold text-white leading-tight">Text, PDF, or Topic</h3>
+                </div>
+
+                <!-- Connector -->
+                <div class="hidden md:block text-slate-700 text-xl">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+                <div class="md:hidden text-slate-700 text-xl rotate-90">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+
+                <!-- Step 2: Engine -->
+                <div class="glass-card card-shimmer flex-1 w-full p-6 lg:p-8 !rounded-[2rem] text-left group border border-indigo-500/30 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-indigo-500/5 group-hover:bg-indigo-500/10 transition-colors"></div>
+                    <div class="w-12 h-12 rounded-xl bg-indigo-500/20 text-indigo-300 flex items-center justify-center text-xl mb-5 border border-indigo-400/30 shadow-[0_0_15px_rgba(99,102,241,0.2)] group-hover:scale-110 transition-transform duration-300 relative z-10">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <p class="text-indigo-400/80 text-xs uppercase tracking-[0.2em] font-bold mb-2 relative z-10">Phase 2: Core Models</p>
+                    <h3 class="text-[1.35rem] font-bold text-white leading-tight relative z-10">LLM + TTS + AI Studio</h3>
+                </div>
+
+                <!-- Connector -->
+                <div class="hidden md:block text-slate-700 text-xl">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+                <div class="md:hidden text-slate-700 text-xl rotate-90">
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+
+                <!-- Step 3: Output -->
+                <div class="glass-card card-shimmer flex-1 w-full p-6 lg:p-8 !rounded-[2rem] text-left group">
+                    <div class="w-12 h-12 rounded-xl bg-fuchsia-400/10 text-fuchsia-300 flex items-center justify-center text-xl mb-5 border border-fuchsia-400/20 group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-play-circle"></i>
+                    </div>
+                    <p class="text-slate-500 text-xs uppercase tracking-[0.2em] font-bold mb-2">Phase 3: Export</p>
+                    <h3 class="text-[1.35rem] font-bold text-white leading-tight">Rendered MP4 Video</h3>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <section id="workflow-map" class="py-24">
+        <div class="container max-w-6xl mx-auto px-6">
+            <div class="max-w-3xl mb-14" data-aos="fade-up">
+                <p class="text-[11px] uppercase tracking-[0.28em] text-cyan-300 font-semibold mb-4">Workflow Map</p>
+                <h2 class="text-3xl md:text-5xl font-display font-extrabold mb-5">Clean timeline, better readability.
+                </h2>
+                <p class="text-slate-400 leading-relaxed">The process is laid out vertically so it reads naturally on
+                    desktop and mobile. Each step stays focused on the actual project flow.</p>
+            </div>
+
+            <div class="space-y-6">
+                <article class="glass-card rounded-[2rem] p-6 md:p-8 grid gap-8 lg:grid-cols-[110px_1fr_280px]"
+                    data-aos="fade-up">
+                    <div class="flex lg:block items-center gap-4">
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-indigo-500/15 text-indigo-300 flex items-center justify-center text-xl font-bold">
+                            01</div>
+                        <div>
+                            <p class="text-xs uppercase tracking-[0.24em] text-slate-500">Step One</p>
+                            <h3 class="text-2xl font-bold mt-2">User Input</h3>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-slate-300 leading-relaxed">The user starts by entering text, uploading a PDF, or
+                            choosing AI topic generation. This is the raw content source for the whole video pipeline.
+                        </p>
+                        <div class="grid sm:grid-cols-2 gap-3 mt-5 text-sm text-slate-300">
+                            <div class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3">Text prompt or pasted
+                                script</div>
+                            <div class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3">PDF or document upload
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rounded-[1.75rem] overflow-hidden bg-white/5 border border-white/10 min-h-[200px]">
+                        <img src="images/step-1.svg" alt="User input stage" class="w-full h-full object-cover">
+                    </div>
+                </article>
+
+                <article class="glass-card rounded-[2rem] p-6 md:p-8 grid gap-8 lg:grid-cols-[110px_1fr_280px]"
+                    data-aos="fade-up">
+                    <div class="flex lg:block items-center gap-4">
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-cyan-400/15 text-cyan-300 flex items-center justify-center text-xl font-bold">
+                            02</div>
+                        <div>
+                            <p class="text-xs uppercase tracking-[0.24em] text-slate-500">Step Two</p>
+                            <h3 class="text-2xl font-bold mt-2">Script Enhancement</h3>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-slate-300 leading-relaxed">The raw input is passed through an LLM to improve
+                            clarity, tone and structure. The result is a polished script that sounds more professional
+                            and presentation-ready.</p>
+                        <div class="grid sm:grid-cols-2 gap-3 mt-5 text-sm text-slate-300">
+                            <div class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3">Shortens and refines
+                                script</div>
+                            <div class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3">Improves professional
+                                tone</div>
+                        </div>
+                    </div>
+                    <div class="rounded-[1.75rem] overflow-hidden bg-white/5 border border-white/10 min-h-[200px]">
+                        <img src="images/step-2.svg" alt="Script enhancement stage" class="w-full h-full object-cover">
+                    </div>
+                </article>
+
+                <article class="glass-card rounded-[2rem] p-6 md:p-8 grid gap-8 lg:grid-cols-[110px_1fr_280px]"
+                    data-aos="fade-up">
+                    <div class="flex lg:block items-center gap-4">
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-fuchsia-500/15 text-fuchsia-300 flex items-center justify-center text-xl font-bold">
+                            03</div>
+                        <div>
+                            <p class="text-xs uppercase tracking-[0.24em] text-slate-500">Step Three</p>
+                            <h3 class="text-2xl font-bold mt-2">Voice Generation</h3>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-slate-300 leading-relaxed">The final script is converted into speech using a TTS
+                            engine. Voice style, language, speed and tone can be configured before sending audio to the
+                            avatar model.</p>
+                        <div class="grid sm:grid-cols-2 gap-3 mt-5 text-sm text-slate-300">
+                            <div class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3">Natural audio output
+                            </div>
+                            <div class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3">Accent and tone control
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rounded-[1.75rem] overflow-hidden bg-white/5 border border-white/10 min-h-[200px]">
+                        <img src="images/step-3.svg" alt="Voice generation stage" class="w-full h-full object-cover">
+                    </div>
+                </article>
+
+                <article class="glass-card rounded-[2rem] p-6 md:p-8 grid gap-8 lg:grid-cols-[110px_1fr_280px]"
+                    data-aos="fade-up">
+                    <div class="flex lg:block items-center gap-4">
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-emerald-500/15 text-emerald-300 flex items-center justify-center text-xl font-bold">
+                            04</div>
+                        <div>
+                            <p class="text-xs uppercase tracking-[0.24em] text-slate-500">Step Four</p>
+                            <h3 class="text-2xl font-bold mt-2">Lip-Sync Processing</h3>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-slate-300 leading-relaxed">The avatar image and generated audio are processed
+                            through SadTalker or Wav2Lip. This stage creates the animated talking frames from the static
+                            visual and voice track.</p>
+                        <div class="grid sm:grid-cols-2 gap-3 mt-5 text-sm text-slate-300">
+                            <div class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3">Avatar image input
+                            </div>
+                            <div class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3">Talking frames output
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rounded-[1.75rem] overflow-hidden bg-white/5 border border-white/10 min-h-[200px]">
+                        <img src="images/step-4.svg" alt="Lip sync stage" class="w-full h-full object-cover">
+                    </div>
+                </article>
+
+                <article class="glass-card rounded-[2rem] p-6 md:p-8 grid gap-8 lg:grid-cols-[110px_1fr_280px]"
+                    data-aos="fade-up">
+                    <div class="flex lg:block items-center gap-4">
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-amber-500/15 text-amber-300 flex items-center justify-center text-xl font-bold">
+                            05</div>
+                        <div>
+                            <p class="text-xs uppercase tracking-[0.24em] text-slate-500">Step Five</p>
+                            <h3 class="text-2xl font-bold mt-2">Video Rendering</h3>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="text-slate-300 leading-relaxed">The generated frames, audio and background are
+                            combined into the final rendered video. This output can then be previewed, downloaded or
+                            delivered through the product flow.</p>
+                        <div class="grid sm:grid-cols-2 gap-3 mt-5 text-sm text-slate-300">
+                            <div class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3">Frames + audio +
+                                background</div>
+                            <div class="rounded-2xl bg-white/5 border border-white/10 px-4 py-3">Final exportable video
+                            </div>
+                        </div>
+                    </div>
+                    <div class="rounded-[1.75rem] bg-white/5 border border-white/10 p-6 flex flex-col justify-center">
+                        <p class="text-xs uppercase tracking-[0.24em] text-slate-500 mb-4">Evaluation</p>
+                        <div class="space-y-3 text-slate-300 text-sm">
+                            <div class="flex justify-between gap-4"><span>Lip-sync accuracy</span><span
+                                    class="text-white">Tracked</span></div>
+                            <div class="flex justify-between gap-4"><span>Render time</span><span
+                                    class="text-white">Measured</span></div>
+                            <div class="flex justify-between gap-4"><span>User satisfaction</span><span
+                                    class="text-white">Reviewed</span></div>
+                            <div class="flex justify-between gap-4"><span>Safety checks</span><span
+                                    class="text-white">Enabled</span></div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="pb-24">
+        <div class="container max-w-7xl mx-auto px-6">
+            <div class="glass p-8 md:p-12 rounded-[2rem] grid gap-8 lg:grid-cols-[1fr_0.8fr]" data-aos="fade-up">
+                <div>
+                    <p class="text-[11px] uppercase tracking-[0.28em] text-cyan-300 font-semibold mb-4">Performance And
+                        Safety</p>
+                    <h2 class="text-3xl md:text-5xl font-display font-extrabold mb-5">What we measure after generation.
+                    </h2>
+                    <p class="text-slate-400 leading-relaxed">The project is not only about generating video. It also
+                        needs output quality tracking and responsible usage checks like watermarking, consent and
+                        identity verification.</p>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-4">
+                    <div class="rounded-[1.5rem] bg-white/5 border border-white/10 p-5">
+                        <h3 class="font-bold mb-3">Technical Metrics</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Lip-sync accuracy, synchronization delay,
+                            rendering time and GPU utilization.</p>
+                    </div>
+                    <div class="rounded-[1.5rem] bg-white/5 border border-white/10 p-5">
+                        <h3 class="font-bold mb-3">User Metrics</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">User satisfaction score, time saved and
+                            conversion impact after deployment.</p>
+                    </div>
+                    <div class="rounded-[1.5rem] bg-white/5 border border-white/10 p-5">
+                        <h3 class="font-bold mb-3">Ethics</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Watermark generated videos and ensure
+                            consent-based avatar creation.</p>
+                    </div>
+                    <div class="rounded-[1.5rem] bg-white/5 border border-white/10 p-5">
+                        <h3 class="font-bold mb-3">Security</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">Identity verification and misuse prevention
+                            should remain part of the system.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="pt-20 pb-12 border-t border-white/5 bg-[#050c16]">
+        <div class="container max-w-7xl mx-auto px-6">
+            <div class="grid gap-12 lg:grid-cols-[1.1fr_0.6fr_0.6fr_0.9fr] mb-16">
+                <div>
+                    <a href="index.html" class="flex items-center gap-3 mb-6">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-cyan-500/20">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <span class="text-2xl font-bold tracking-tight">Gen<span class="text-cyan-300">AI</span></span>
+                    </a>
+                    <p class="text-slate-400 max-w-md leading-relaxed">
+                        Premium AI avatar infrastructure for product launches, outbound campaigns and modern training
+                        systems.
+                    </p>
+                    <div class="flex gap-3 mt-6">
+                        <a href="#" aria-label="Twitter" class="home-social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn" class="home-social-link"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram" class="home-social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h5 class="home-footer-title">Platform</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="index.html" class="hover:text-cyan-300 transition">Overview</a></li>
+                        <li><a href="features.html" class="hover:text-cyan-300 transition">Feature Stack</a></li>
+                        <li><a href="pricing.html" class="hover:text-cyan-300 transition">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="home-footer-title">Resources</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="how-it-works.html" class="hover:text-cyan-300 transition">Workflow</a></li>
+                        <li><a href="demo.html" class="hover:text-cyan-300 transition">Live Demo</a></li>
+                        <li><a href="contact.html" class="hover:text-cyan-300 transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="home-footer-card">
+                    <h5 class="home-footer-title">Weekly Product Notes</h5>
+                    <p class="text-slate-400 text-sm leading-relaxed mt-3">
+                        Get updates on new avatar flows, automation layers and shipping improvements.
+                    </p>
+                    <form class="relative mt-6">
+                        <input type="email" placeholder="Your email"
+                            class="w-full bg-white/5 border border-white/10 rounded-full py-4 pl-5 pr-14 text-sm focus:outline-none focus:border-cyan-400/50 transition">
+                        <button aria-label="Submit email"
+                            class="absolute right-2 top-2 w-10 h-10 rounded-full bg-gradient-to-r from-cyan-400 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-cyan-500/20">
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div
+                class="border-t border-white/5 pt-8 flex flex-col md:flex-row gap-4 md:items-center md:justify-between text-xs uppercase tracking-[0.28em] text-slate-600">
+                <p>&copy; 2026 GenAI Avatar Studio</p>
+                <p>Built for premium AI video production</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        AOS.init({ once: true });
+    </script>
+</body>
+
+</html>

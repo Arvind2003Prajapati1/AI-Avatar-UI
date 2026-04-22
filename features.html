@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features | GenAI AI Video Creator</title>
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="homepage bg-[#07111f] text-white font-sans overflow-x-hidden">
+
+
+    <!-- NAVBAR -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-6 glass">
+        <div class="container max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <div
+                    class="w-11 h-11 bg-gradient-to-br from-cyan-400 to-indigo-500 rounded-2xl flex items-center justify-center shadow-lg shadow-cyan-500/20">
+                    <i class="fas fa-bolt text-white text-lg"></i>
+                </div>
+                <span class="text-2xl font-bold tracking-tight">Gen<span class="text-cyan-300">AI</span></span>
+            </a>
+
+            <div
+                class="hidden lg:flex items-center gap-8 text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-300">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="features.html" class="nav-link active">Features</a>
+                <a href="how-it-works.html" class="nav-link">How it Works</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="login.html" class="home-btn-secondary home-btn-nav">Login</a>
+                <a href="demo.html" class="home-btn-primary home-btn-nav">Start Building</a>
+            </div>
+
+            <button id="menu-btn" aria-label="Open navigation menu" class="lg:hidden text-2xl text-white outline-none">
+                <i class="fas fa-bars-staggered"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu"
+        class="fixed inset-0 z-[60] bg-[#07111f] flex flex-col items-center justify-center space-y-8 text-xl font-extrabold uppercase p-10 tracking-[0.24em]">
+        <button id="close-btn" aria-label="Close navigation menu"
+            class="absolute top-8 right-8 text-4xl text-slate-500">&times;</button>
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="how-it-works.html">How it Works</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="contact.html">Contact</a>
+        <a href="demo.html" class="home-btn-primary">Start Building</a>
+        <a href="login.html" class="home-btn-secondary">Login</a>
+    </div>
+
+    <!-- FEATURES HERO -->
+    <header class="pt-40 sm:pt-44 lg:pt-48 pb-16 sm:pb-20 relative">
+        <div
+            class="absolute inset-x-0 top-0 h-[32rem] bg-[radial-gradient(circle_at_top,rgba(99,102,241,0.18),transparent_58%)] pointer-events-none">
+        </div>
+        <div class="container max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-[1.15fr_0.85fr] gap-8 lg:gap-12 items-start">
+                <div data-aos="fade-up">
+                    <span
+                        class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-cyan-400/20 bg-cyan-400/10 text-cyan-200 text-[11px] font-extrabold tracking-[0.24em] uppercase">Feature
+                        Blueprint</span>
+                    <h1 class="mt-6 text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.02] max-w-4xl">Everything
+                        inside the <span class="text-gradient">AI avatar video system</span></h1>
+                    <p class="mt-6 max-w-3xl text-slate-300 text-base sm:text-lg leading-8">This page breaks the project
+                        into clear modules so users can understand what the platform actually does: script enhancement,
+                        voice generation, lip-sync video creation, backend orchestration, frontend controls, and cloud
+                        delivery.</p>
+                    <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                        <a href="demo.html" class="home-btn-primary">Open Demo Flow</a>
+                        <a href="how-it-works.html" class="home-btn-secondary">See Workflow</a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-[2rem] p-5 sm:p-6 lg:p-7" data-aos="fade-up" data-aos-delay="120">
+                    <div class="flex items-center justify-between gap-4 pb-5 border-b border-white/8">
+                        <div>
+                            <p class="text-xs uppercase tracking-[0.28em] text-slate-500">Platform Layers</p>
+                            <h2 class="mt-2 text-2xl font-bold">6 connected modules</h2>
+                        </div>
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-gradient-to-br from-cyan-400/25 to-indigo-500/20 flex items-center justify-center text-cyan-300 text-xl">
+                            <i class="fas fa-diagram-project"></i>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3 mt-5">
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <p class="text-xs uppercase tracking-[0.22em] text-slate-500">Input</p>
+                            <p class="mt-2 text-sm text-slate-200 leading-6">Topic, raw text, PDF, avatar image, voice
+                                settings</p>
+                        </div>
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <p class="text-xs uppercase tracking-[0.22em] text-slate-500">Output</p>
+                            <p class="mt-2 text-sm text-slate-200 leading-6">Rendered MP4 with synced face, audio and
+                                background</p>
+                        </div>
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <p class="text-xs uppercase tracking-[0.22em] text-slate-500">Models</p>
+                            <p class="mt-2 text-sm text-slate-200 leading-6">GPT, TTS engine, Wav2Lip or SadTalker
+                                pipeline</p>
+                        </div>
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <p class="text-xs uppercase tracking-[0.22em] text-slate-500">Deployment</p>
+                            <p class="mt-2 text-sm text-slate-200 leading-6">FastAPI, storage layer, Docker and
+                                GPU-ready cloud setup</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="pb-16 sm:pb-20">
+        <div class="container max-w-7xl mx-auto px-6">
+            <div class="grid sm:grid-cols-2 xl:grid-cols-3 gap-5 sm:gap-6">
+                <article class="glass-card rounded-[2rem] p-6 sm:p-7" data-aos="fade-up">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-indigo-500/15 text-indigo-300 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3 class="mt-5 text-2xl font-bold">LLM Script Engine</h3>
+                    <p class="mt-3 text-slate-300 leading-7">Transforms rough input into a polished narration script for
+                        training, sales, product demo or educational use.</p>
+                    <ul class="mt-5 space-y-3 text-sm text-slate-400 leading-6">
+                        <li>Works with raw text, uploaded PDFs and topic prompts</li>
+                        <li>Supports short-form, formal and friendly tone selection</li>
+                        <li>Can convert bullet points into full script paragraphs</li>
+                    </ul>
+                </article>
+
+                <article class="glass-card rounded-[2rem] p-6 sm:p-7" data-aos="fade-up" data-aos-delay="80">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-cyan-400/15 text-cyan-300 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-wave-square"></i>
+                    </div>
+                    <h3 class="mt-5 text-2xl font-bold">Text to Speech</h3>
+                    <p class="mt-3 text-slate-300 leading-7">Converts the script into natural-sounding audio using
+                        high-quality TTS providers and controllable voice settings.</p>
+                    <ul class="mt-5 space-y-3 text-sm text-slate-400 leading-6">
+                        <li>Male or female voice selection</li>
+                        <li>Pitch, speed and accent control</li>
+                        <li>Multi-language output support</li>
+                    </ul>
+                </article>
+
+                <article class="glass-card rounded-[2rem] p-6 sm:p-7" data-aos="fade-up" data-aos-delay="140">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-fuchsia-500/15 text-fuchsia-300 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-user-astronaut"></i>
+                    </div>
+                    <h3 class="mt-5 text-2xl font-bold">Avatar Generation</h3>
+                    <p class="mt-3 text-slate-300 leading-7">Uses a still face image and audio track to create a talking
+                        avatar with synchronized lips and expressive movement.</p>
+                    <ul class="mt-5 space-y-3 text-sm text-slate-400 leading-6">
+                        <li>Built around Wav2Lip or SadTalker style pipelines</li>
+                        <li>Facial landmark extraction and expression mapping</li>
+                        <li>Rendered frame-by-frame for realistic motion</li>
+                    </ul>
+                </article>
+
+                <article class="glass-card rounded-[2rem] p-6 sm:p-7" data-aos="fade-up">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-300 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-server"></i>
+                    </div>
+                    <h3 class="mt-5 text-2xl font-bold">FastAPI Backend</h3>
+                    <p class="mt-3 text-slate-300 leading-7">The backend coordinates every stage from prompt enhancement
+                        to audio generation, render jobs, file saving and final delivery.</p>
+                    <ul class="mt-5 space-y-3 text-sm text-slate-400 leading-6">
+                        <li>Accepts user requests and uploaded assets</li>
+                        <li>Triggers model APIs and video rendering pipeline</li>
+                        <li>Returns status, output paths and final video data</li>
+                    </ul>
+                </article>
+
+                <article class="glass-card rounded-[2rem] p-6 sm:p-7" data-aos="fade-up" data-aos-delay="80">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-300 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h3 class="mt-5 text-2xl font-bold">Frontend Controls</h3>
+                    <p class="mt-3 text-slate-300 leading-7">A clear user interface helps people upload content, choose
+                        options, preview progress and export their generated videos.</p>
+                    <ul class="mt-5 space-y-3 text-sm text-slate-400 leading-6">
+                        <li>Text area, upload field, avatar and voice selector</li>
+                        <li>Emotion, language and background choices</li>
+                        <li>Progress state and download-ready output</li>
+                    </ul>
+                </article>
+
+                <article class="glass-card rounded-[2rem] p-6 sm:p-7" data-aos="fade-up" data-aos-delay="140">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-sky-500/15 text-sky-300 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                    </div>
+                    <h3 class="mt-5 text-2xl font-bold">Cloud Deployment</h3>
+                    <p class="mt-3 text-slate-300 leading-7">The final stack is designed for SaaS-style deployment so
+                        rendering and storage can grow with real project usage.</p>
+                    <ul class="mt-5 space-y-3 text-sm text-slate-400 leading-6">
+                        <li>AWS EC2, S3 and Docker container support</li>
+                        <li>GPU-based rendering for faster processing</li>
+                        <li>Scalable architecture for multiple users</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 sm:py-20 bg-white/[0.02]">
+        <div class="container max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-[0.92fr_1.08fr] gap-8 lg:gap-10 items-start">
+                <div class="glass-card rounded-[2rem] p-6 sm:p-8" data-aos="fade-up">
+                    <p class="text-xs uppercase tracking-[0.28em] text-cyan-300">Feature Flow</p>
+                    <h2 class="mt-4 text-3xl sm:text-4xl font-bold leading-tight">How these modules connect in one
+                        production pipeline</h2>
+                    <p class="mt-4 text-slate-300 leading-8">Instead of showing isolated tools, the platform joins each
+                        capability into one automated system. That makes it more useful for real-world deployment and
+                        easier to explain in a project presentation.</p>
+
+                    <div class="mt-8 space-y-4">
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <p class="text-sm font-semibold text-white">Step 1</p>
+                            <p class="mt-2 text-sm text-slate-400 leading-6">User enters raw text, uploads a PDF or
+                                selects a topic for generation.</p>
+                        </div>
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <p class="text-sm font-semibold text-white">Step 2</p>
+                            <p class="mt-2 text-sm text-slate-400 leading-6">LLM enhances the content into a short,
+                                clean and presentation-ready script.</p>
+                        </div>
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <p class="text-sm font-semibold text-white">Step 3</p>
+                            <p class="mt-2 text-sm text-slate-400 leading-6">TTS creates audio, avatar engine syncs
+                                lips, and FFmpeg merges final layers.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass rounded-[2rem] p-3 sm:p-4 lg:p-5" data-aos="fade-up" data-aos-delay="100">
+                    <img src="images/feature-showcase.svg"
+                        class="w-full rounded-[1.6rem] border border-white/6 bg-[#08111d]"
+                        alt="Feature showcase illustration">
+                    <div class="grid sm:grid-cols-3 gap-3 mt-4">
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <p class="text-xs uppercase tracking-[0.22em] text-slate-500">Deep Learning</p>
+                            <p class="mt-3 text-sm text-slate-200 leading-6">CNN face extraction, temporal modeling and
+                                GAN-assisted visual realism</p>
+                        </div>
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <p class="text-xs uppercase tracking-[0.22em] text-slate-500">Rendering</p>
+                            <p class="mt-3 text-sm text-slate-200 leading-6">Frames, audio and background are merged
+                                into one MP4 output</p>
+                        </div>
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <p class="text-xs uppercase tracking-[0.22em] text-slate-500">Result</p>
+                            <p class="mt-3 text-sm text-slate-200 leading-6">A fully automated talking-avatar workflow
+                                ready for demos or SaaS</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 sm:py-20">
+        <div class="container max-w-7xl mx-auto px-6">
+            <div class="grid xl:grid-cols-[0.95fr_1.05fr] gap-8 lg:gap-10">
+                <div class="glass-card rounded-[2rem] p-6 sm:p-8" data-aos="fade-up">
+                    <p class="text-xs uppercase tracking-[0.28em] text-cyan-300">System Details</p>
+                    <h2 class="mt-4 text-3xl font-bold">Recommended backend endpoints</h2>
+                    <div class="mt-6 space-y-3">
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <p class="font-mono text-sm text-cyan-300">POST /script</p>
+                            <p class="mt-2 text-sm text-slate-400 leading-6">Enhance prompt or document content into a
+                                structured narration script.</p>
+                        </div>
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <p class="font-mono text-sm text-cyan-300">POST /voice</p>
+                            <p class="mt-2 text-sm text-slate-400 leading-6">Generate voice output from the selected
+                                script, tone and language settings.</p>
+                        </div>
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <p class="font-mono text-sm text-cyan-300">POST /avatar</p>
+                            <p class="mt-2 text-sm text-slate-400 leading-6">Run the lip-sync engine and create the
+                                video frames from audio plus image.</p>
+                        </div>
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <p class="font-mono text-sm text-cyan-300">GET /status/{id}</p>
+                            <p class="mt-2 text-sm text-slate-400 leading-6">Track progress while generation and
+                                rendering are running in the background.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-[2rem] p-6 sm:p-8" data-aos="fade-up" data-aos-delay="100">
+                    <p class="text-xs uppercase tracking-[0.28em] text-cyan-300">UX Checklist</p>
+                    <h2 class="mt-4 text-3xl font-bold">What the frontend should include</h2>
+                    <div class="grid sm:grid-cols-2 gap-4 mt-6">
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <h3 class="text-lg font-semibold">Input Panel</h3>
+                            <p class="mt-2 text-sm text-slate-400 leading-6">Text editor, upload option, topic box and
+                                quick prompt suggestions.</p>
+                        </div>
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <h3 class="text-lg font-semibold">Selection Area</h3>
+                            <p class="mt-2 text-sm text-slate-400 leading-6">Avatar choice, voice profile, accent,
+                                emotion and language switch.</p>
+                        </div>
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <h3 class="text-lg font-semibold">Preview Block</h3>
+                            <p class="mt-2 text-sm text-slate-400 leading-6">Render progress, sample audio, output
+                                thumbnail and final video preview.</p>
+                        </div>
+                        <div class="rounded-2xl border border-white/8 bg-white/5 p-4">
+                            <h3 class="text-lg font-semibold">Export Actions</h3>
+                            <p class="mt-2 text-sm text-slate-400 leading-6">Download button, retry option and job
+                                history for generated files.</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 rounded-[1.6rem] border border-cyan-400/15 bg-cyan-400/8 p-5">
+                        <p class="text-sm text-cyan-100 leading-7">The goal is not only a good-looking page. It should
+                            explain the project clearly, feel modern on desktop, and stack neatly on smaller screens
+                            without broken spacing or squeezed text.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="pt-20 pb-12 border-t border-white/5 bg-[#050c16]">
+        <div class="container max-w-7xl mx-auto px-6">
+            <div class="grid gap-12 lg:grid-cols-[1.1fr_0.6fr_0.6fr_0.9fr] mb-16">
+                <div>
+                    <a href="index.html" class="flex items-center gap-3 mb-6">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-cyan-500/20">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <span class="text-2xl font-bold tracking-tight">Gen<span class="text-cyan-300">AI</span></span>
+                    </a>
+                    <p class="text-slate-400 max-w-md leading-relaxed">
+                        Premium AI avatar infrastructure for product launches, outbound campaigns and modern training
+                        systems.
+                    </p>
+                    <div class="flex gap-3 mt-6">
+                        <a href="#" aria-label="Twitter" class="home-social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn" class="home-social-link"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram" class="home-social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h5 class="home-footer-title">Platform</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="index.html" class="hover:text-cyan-300 transition">Overview</a></li>
+                        <li><a href="features.html" class="hover:text-cyan-300 transition">Feature Stack</a></li>
+                        <li><a href="pricing.html" class="hover:text-cyan-300 transition">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="home-footer-title">Resources</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="how-it-works.html" class="hover:text-cyan-300 transition">Workflow</a></li>
+                        <li><a href="demo.html" class="hover:text-cyan-300 transition">Live Demo</a></li>
+                        <li><a href="contact.html" class="hover:text-cyan-300 transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="home-footer-card">
+                    <h5 class="home-footer-title">Weekly Product Notes</h5>
+                    <p class="text-slate-400 text-sm leading-relaxed mt-3">
+                        Get updates on new avatar flows, automation layers and shipping improvements.
+                    </p>
+                    <form class="relative mt-6">
+                        <input type="email" placeholder="Your email"
+                            class="w-full bg-white/5 border border-white/10 rounded-full py-4 pl-5 pr-14 text-sm focus:outline-none focus:border-cyan-400/50 transition">
+                        <button aria-label="Submit email"
+                            class="absolute right-2 top-2 w-10 h-10 rounded-full bg-gradient-to-r from-cyan-400 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-cyan-500/20">
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div
+                class="border-t border-white/5 pt-8 flex flex-col md:flex-row gap-4 md:items-center md:justify-between text-xs uppercase tracking-[0.28em] text-slate-600">
+                <p>&copy; 2026 GenAI Avatar Studio</p>
+                <p>Built for premium AI video production</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        AOS.init({ once: true });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | GenAI AI Avatar Video Generator</title>
+    <meta name="description" content="Create your free GenAI account and start generating hyper-realistic AI avatar videos in minutes.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="homepage bg-[#07111f] text-white font-sans overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-6 glass">
+        <div class="container max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-gradient-to-br from-cyan-400 to-indigo-500 rounded-2xl flex items-center justify-center shadow-lg shadow-cyan-500/20">
+                    <i class="fas fa-bolt text-white text-lg"></i>
+                </div>
+                <span class="text-2xl font-bold tracking-tight">Gen<span class="text-cyan-300">AI</span></span>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-8 text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-300">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="how-it-works.html" class="nav-link">How it Works</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="login.html" class="home-btn-secondary home-btn-nav">Login</a>
+                <a href="demo.html" class="home-btn-primary home-btn-nav">Start Building</a>
+            </div>
+
+            <button id="menu-btn" aria-label="Open navigation menu" class="lg:hidden text-2xl text-white outline-none">
+                <i class="fas fa-bars-staggered"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-[#07111f] flex flex-col items-center justify-center space-y-8 text-xl font-extrabold uppercase p-10 tracking-[0.24em]">
+        <button id="close-btn" aria-label="Close navigation menu" class="absolute top-8 right-8 text-4xl text-slate-500">&times;</button>
+        <a href="index.html" class="hover:text-cyan-300 transition">Home</a>
+        <a href="features.html" class="hover:text-cyan-300 transition">Features</a>
+        <a href="how-it-works.html" class="hover:text-cyan-300 transition">How it Works</a>
+        <a href="pricing.html" class="hover:text-cyan-300 transition">Pricing</a>
+        <a href="contact.html" class="hover:text-cyan-300 transition">Contact</a>
+        <a href="demo.html" class="home-btn-primary">Start Building</a>
+        <a href="login.html" class="home-btn-secondary">Login</a>
+    </div>
+
+    <!-- SIGNUP SECTION -->
+    <section class="min-h-screen flex items-center justify-center pt-32 pb-20 relative overflow-hidden">
+        <!-- Animated BG Orbs -->
+        <div class="absolute -top-40 right-1/4 w-[600px] h-[600px] bg-purple-500/10 rounded-full blur-[80px] -z-10 animate-pulse"></div>
+        <div class="absolute -bottom-40 left-1/4 w-[500px] h-[500px] bg-indigo-500/10 rounded-full blur-[80px] -z-10 animate-pulse"></div>
+        <div class="absolute top-1/3 left-1/2 -translate-x-1/2 w-[350px] h-[350px] bg-cyan-400/5 rounded-full blur-[80px] -z-10"></div>
+
+        <div class="container max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+                <!-- LEFT: Signup Form -->
+                <div data-aos="fade-right" data-aos-duration="1200">
+                    <div class="glass p-10 md:p-14 rounded-[3rem] border-white/5 shadow-2xl relative overflow-hidden">
+                        <!-- Decorative glow -->
+                        <div class="absolute -top-20 -left-20 w-40 h-40 bg-purple-500/20 rounded-full blur-3xl"></div>
+                        <div class="absolute -bottom-20 -right-20 w-40 h-40 bg-indigo-500/15 rounded-full blur-3xl"></div>
+
+                        <div class="relative z-10">
+                            <div class="text-center mb-10">
+                                <div class="w-16 h-16 bg-gradient-to-tr from-purple-500 to-indigo-400 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-purple-500/30">
+                                    <i class="fas fa-user-plus text-white text-2xl"></i>
+                                </div>
+                                <h2 class="text-3xl font-display font-extrabold mb-3">Create Account</h2>
+                                <p class="text-slate-500 text-sm">Join the future of AI video creation</p>
+                            </div>
+
+                            <!-- Social Signup -->
+                            <div class="grid grid-cols-2 gap-4 mb-8">
+                                <button id="google-signup-btn" class="auth-social-btn flex items-center justify-center gap-3 py-4 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-purple-500/30 transition-all duration-300 text-sm font-semibold group">
+                                    <i class="fab fa-google text-lg text-red-400 group-hover:scale-110 transition-transform"></i>
+                                    Google
+                                </button>
+                                <button id="github-signup-btn" class="auth-social-btn flex items-center justify-center gap-3 py-4 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-purple-500/30 transition-all duration-300 text-sm font-semibold group">
+                                    <i class="fab fa-github text-lg group-hover:scale-110 transition-transform"></i>
+                                    GitHub
+                                </button>
+                            </div>
+
+                            <!-- Divider -->
+                            <div class="flex items-center gap-4 mb-8">
+                                <div class="flex-1 h-px bg-white/10"></div>
+                                <span class="text-slate-600 text-xs uppercase font-bold tracking-widest">or sign up with email</span>
+                                <div class="flex-1 h-px bg-white/10"></div>
+                            </div>
+
+                            <!-- Signup Form -->
+                            <form id="signup-form" class="space-y-5">
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div>
+                                        <label for="first-name" class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3">First Name</label>
+                                        <div class="relative">
+                                            <i class="fas fa-user absolute left-5 top-1/2 -translate-y-1/2 text-slate-600"></i>
+                                            <input type="text" id="first-name" placeholder="John"
+                                                class="w-full bg-white/5 border border-white/10 rounded-2xl py-4 pl-14 pr-6 text-sm focus:outline-none focus:border-purple-500/50 transition placeholder-slate-700">
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <label for="last-name" class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3">Last Name</label>
+                                        <div class="relative">
+                                            <i class="fas fa-user absolute left-5 top-1/2 -translate-y-1/2 text-slate-600"></i>
+                                            <input type="text" id="last-name" placeholder="Doe"
+                                                class="w-full bg-white/5 border border-white/10 rounded-2xl py-4 pl-14 pr-6 text-sm focus:outline-none focus:border-purple-500/50 transition placeholder-slate-700">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <label for="signup-email" class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3">Email Address</label>
+                                    <div class="relative">
+                                        <i class="fas fa-envelope absolute left-5 top-1/2 -translate-y-1/2 text-slate-600"></i>
+                                        <input type="email" id="signup-email" placeholder="creator@genai.com"
+                                            class="w-full bg-white/5 border border-white/10 rounded-2xl py-4 pl-14 pr-6 text-sm focus:outline-none focus:border-purple-500/50 transition placeholder-slate-700">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label for="signup-password" class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3">Password</label>
+                                    <div class="relative">
+                                        <i class="fas fa-lock absolute left-5 top-1/2 -translate-y-1/2 text-slate-600"></i>
+                                        <input type="password" id="signup-password" placeholder="Min. 8 characters"
+                                            class="w-full bg-white/5 border border-white/10 rounded-2xl py-4 pl-14 pr-14 text-sm focus:outline-none focus:border-purple-500/50 transition placeholder-slate-700">
+                                        <button type="button" id="toggle-signup-password" class="absolute right-5 top-1/2 -translate-y-1/2 text-slate-600 hover:text-slate-400 transition">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </div>
+                                    <!-- Password Strength Indicator -->
+                                    <div class="flex gap-2 mt-3">
+                                        <div id="strength-1" class="flex-1 h-1 rounded-full bg-white/10 transition-all duration-300"></div>
+                                        <div id="strength-2" class="flex-1 h-1 rounded-full bg-white/10 transition-all duration-300"></div>
+                                        <div id="strength-3" class="flex-1 h-1 rounded-full bg-white/10 transition-all duration-300"></div>
+                                        <div id="strength-4" class="flex-1 h-1 rounded-full bg-white/10 transition-all duration-300"></div>
+                                    </div>
+                                    <p id="strength-text" class="text-xs text-slate-600 mt-2"></p>
+                                </div>
+                                <div>
+                                    <label for="signup-confirm-password" class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3">Confirm Password</label>
+                                    <div class="relative">
+                                        <i class="fas fa-lock absolute left-5 top-1/2 -translate-y-1/2 text-slate-600"></i>
+                                        <input type="password" id="signup-confirm-password" placeholder="Repeat password"
+                                            class="w-full bg-white/5 border border-white/10 rounded-2xl py-4 pl-14 pr-6 text-sm focus:outline-none focus:border-purple-500/50 transition placeholder-slate-700">
+                                    </div>
+                                </div>
+
+                                <!-- Terms -->
+                                <div class="flex items-start gap-3">
+                                    <input type="checkbox" id="agree-terms" class="w-4 h-4 rounded bg-white/5 border-white/10 accent-purple-500 mt-1">
+                                    <label for="agree-terms" class="text-sm text-slate-400 cursor-pointer leading-relaxed">
+                                        I agree to the <a href="#" class="text-indigo-400 hover:text-indigo-300 font-semibold">Terms of Service</a> 
+                                        and <a href="#" class="text-indigo-400 hover:text-indigo-300 font-semibold">Privacy Policy</a>
+                                    </label>
+                                </div>
+
+                                <button type="submit" id="signup-submit-btn"
+                                    class="w-full py-5 text-lg tracking-wide font-bold rounded-2xl group relative overflow-hidden text-white"
+                                    style="background: linear-gradient(45deg, #a855f7, #6366f1); box-shadow: 0 10px 20px -10px rgba(168, 85, 247, 0.5);">
+                                    <span class="relative z-10">Create Free Account <i class="fas fa-rocket ml-2 group-hover:translate-x-2 transition-transform"></i></span>
+                                </button>
+                            </form>
+
+                            <p class="text-center text-slate-500 text-sm mt-8">
+                                Already have an account? <a href="login.html" class="text-indigo-400 hover:text-indigo-300 font-bold transition">Sign In</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT: Features Panel -->
+                <div class="hidden lg:block" data-aos="fade-left" data-aos-duration="1200">
+                    <div class="inline-flex items-center px-4 py-2 bg-purple-500/10 border border-purple-500/20 rounded-full text-purple-400 text-xs font-bold uppercase tracking-widest mb-8">
+                        <span class="w-2 h-2 rounded-full bg-purple-500 animate-pulse mr-3"></span> Free Tier Available
+                    </div>
+                    <h1 class="text-5xl lg:text-6xl font-display font-extrabold mb-8 leading-tight">
+                        Start Creating <br> <span class="text-gradient">AI Videos Free.</span>
+                    </h1>
+                    <p class="text-slate-400 text-lg mb-12 max-w-lg leading-relaxed">
+                        No credit card required. Get instant access to our neural video engine and create your first AI avatar video in under 3 minutes.
+                    </p>
+
+                    <!-- Feature Checklist -->
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-green-500/10 rounded-xl flex items-center justify-center text-green-500 flex-shrink-0">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <p class="text-slate-300 font-semibold">5 free AI avatar video credits per month</p>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-green-500/10 rounded-xl flex items-center justify-center text-green-500 flex-shrink-0">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <p class="text-slate-300 font-semibold">Access to 20+ premium AI avatars</p>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-green-500/10 rounded-xl flex items-center justify-center text-green-500 flex-shrink-0">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <p class="text-slate-300 font-semibold">Neural TTS with 99.8% human parity</p>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-green-500/10 rounded-xl flex items-center justify-center text-green-500 flex-shrink-0">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <p class="text-slate-300 font-semibold">10+ languages supported on free tier</p>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-green-500/10 rounded-xl flex items-center justify-center text-green-500 flex-shrink-0">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <p class="text-slate-300 font-semibold">720p HD exports with no watermark</p>
+                        </div>
+                    </div>
+
+                    <!-- Trusted by -->
+                    <div class="mt-14 pt-10 border-t border-white/5">
+                        <p class="text-slate-600 text-xs uppercase font-bold tracking-widest mb-6">Trusted by teams at</p>
+                        <div class="flex items-center gap-8 text-slate-600 text-2xl">
+                            <i class="fab fa-google opacity-40 hover:opacity-80 transition"></i>
+                            <i class="fab fa-microsoft opacity-40 hover:opacity-80 transition"></i>
+                            <i class="fab fa-amazon opacity-40 hover:opacity-80 transition"></i>
+                            <i class="fab fa-spotify opacity-40 hover:opacity-80 transition"></i>
+                            <i class="fab fa-slack opacity-40 hover:opacity-80 transition"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="pt-20 pb-12 border-t border-white/5 bg-[#050c16]">
+        <div class="container max-w-7xl mx-auto px-6">
+            <div class="grid gap-12 lg:grid-cols-[1.1fr_0.6fr_0.6fr_0.9fr] mb-16">
+                <div>
+                    <a href="index.html" class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-cyan-500/20">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <span class="text-2xl font-bold tracking-tight">Gen<span class="text-cyan-300">AI</span></span>
+                    </a>
+                    <p class="text-slate-400 max-w-md leading-relaxed">
+                        Premium AI avatar infrastructure for product launches, outbound campaigns and modern training systems.
+                    </p>
+                    <div class="flex gap-3 mt-6">
+                        <a href="#" aria-label="Twitter" class="home-social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn" class="home-social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram" class="home-social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h5 class="home-footer-title">Platform</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="index.html" class="hover:text-cyan-300 transition">Overview</a></li>
+                        <li><a href="features.html" class="hover:text-cyan-300 transition">Feature Stack</a></li>
+                        <li><a href="pricing.html" class="hover:text-cyan-300 transition">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="home-footer-title">Resources</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="how-it-works.html" class="hover:text-cyan-300 transition">Workflow</a></li>
+                        <li><a href="demo.html" class="hover:text-cyan-300 transition">Live Demo</a></li>
+                        <li><a href="contact.html" class="hover:text-cyan-300 transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="home-footer-card">
+                    <h5 class="home-footer-title">Weekly Product Notes</h5>
+                    <p class="text-slate-400 text-sm leading-relaxed mt-3">
+                        Get updates on new avatar flows, automation layers and shipping improvements.
+                    </p>
+                    <form class="relative mt-6">
+                        <input type="email" placeholder="Your email"
+                            class="w-full bg-white/5 border border-white/10 rounded-full py-4 pl-5 pr-14 text-sm focus:outline-none focus:border-cyan-400/50 transition">
+                        <button aria-label="Submit email"
+                            class="absolute right-2 top-2 w-10 h-10 rounded-full bg-gradient-to-r from-cyan-400 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-cyan-500/20">
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row gap-4 md:items-center md:justify-between text-xs uppercase tracking-[0.28em] text-slate-600">
+                <p>&copy; 2026 GenAI Avatar Studio</p>
+                <p>Built for premium AI video production</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        AOS.init({ once: true });
+
+        // Toggle password visibility
+        const toggleSignupPwd = document.getElementById('toggle-signup-password');
+        const signupPwdInput = document.getElementById('signup-password');
+        if (toggleSignupPwd && signupPwdInput) {
+            toggleSignupPwd.addEventListener('click', () => {
+                const type = signupPwdInput.type === 'password' ? 'text' : 'password';
+                signupPwdInput.type = type;
+                toggleSignupPwd.querySelector('i').classList.toggle('fa-eye');
+                toggleSignupPwd.querySelector('i').classList.toggle('fa-eye-slash');
+            });
+        }
+
+        // Password Strength Indicator
+        if (signupPwdInput) {
+            signupPwdInput.addEventListener('input', () => {
+                const val = signupPwdInput.value;
+                let strength = 0;
+                if (val.length >= 8) strength++;
+                if (/[A-Z]/.test(val)) strength++;
+                if (/[0-9]/.test(val)) strength++;
+                if (/[^A-Za-z0-9]/.test(val)) strength++;
+
+                const colors = ['bg-red-500', 'bg-orange-500', 'bg-yellow-400', 'bg-green-500'];
+                const labels = ['Weak', 'Fair', 'Good', 'Strong'];
+
+                for (let i = 1; i <= 4; i++) {
+                    const bar = document.getElementById('strength-' + i);
+                    bar.className = 'flex-1 h-1 rounded-full transition-all duration-300';
+                    if (i <= strength) {
+                        bar.classList.add(colors[strength - 1]);
+                    } else {
+                        bar.classList.add('bg-white/10');
+                    }
+                }
+
+                const strengthText = document.getElementById('strength-text');
+                if (val.length === 0) {
+                    strengthText.textContent = '';
+                } else {
+                    strengthText.textContent = labels[strength - 1] || 'Too short';
+                    strengthText.className = 'text-xs mt-2 ' + (strength >= 3 ? 'text-green-400' : strength >= 2 ? 'text-yellow-400' : 'text-red-400');
+                }
+            });
+        }
+
+        // Signup form simulation
+        const signupForm = document.getElementById('signup-form');
+        if (signupForm) {
+            signupForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const firstName = document.getElementById('first-name').value;
+                const lastName = document.getElementById('last-name').value;
+                const email = document.getElementById('signup-email').value;
+                const password = document.getElementById('signup-password').value;
+                const confirmPassword = document.getElementById('signup-confirm-password').value;
+                const agreeTerms = document.getElementById('agree-terms').checked;
+
+                if (!firstName || !lastName || !email || !password || !confirmPassword) {
+                    showToast('Please fill in all fields!', 'error');
+                    return;
+                }
+                if (!validateEmail(email)) {
+                    showToast('Please enter a valid email!', 'error');
+                    return;
+                }
+                if (password.length < 8) {
+                    showToast('Password must be at least 8 characters!', 'error');
+                    return;
+                }
+                if (password !== confirmPassword) {
+                    showToast('Passwords do not match!', 'error');
+                    return;
+                }
+                if (!agreeTerms) {
+                    showToast('Please agree to the Terms of Service!', 'warning');
+                    return;
+                }
+
+                const btn = document.getElementById('signup-submit-btn');
+                btn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> Creating Account...';
+                btn.disabled = true;
+
+                setTimeout(() => {
+                    btn.innerHTML = '<i class="fas fa-check-circle mr-2"></i> Account Created!';
+                    btn.style.background = 'linear-gradient(45deg, #22c55e, #10b981)';
+                    showToast('Welcome to GenAI! Redirecting to login...', 'success');
+
+                    setTimeout(() => {
+                        window.location.href = 'login.html';
+                    }, 2000);
+                }, 2500);
+            });
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | GenAI AI Avatar Video Generator</title>
+    <meta name="description" content="Login to GenAI to access your AI Avatar Video Generator dashboard and start creating hyper-realistic videos.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="homepage bg-[#07111f] text-white font-sans overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-6 glass">
+        <div class="container max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-gradient-to-br from-cyan-400 to-indigo-500 rounded-2xl flex items-center justify-center shadow-lg shadow-cyan-500/20">
+                    <i class="fas fa-bolt text-white text-lg"></i>
+                </div>
+                <span class="text-2xl font-bold tracking-tight">Gen<span class="text-cyan-300">AI</span></span>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-8 text-[11px] font-semibold uppercase tracking-[0.24em] text-slate-300">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="how-it-works.html" class="nav-link">How it Works</a>
+                <a href="pricing.html" class="nav-link">Pricing</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="login.html" class="home-btn-secondary home-btn-nav">Login</a>
+                <a href="demo.html" class="home-btn-primary home-btn-nav">Start Building</a>
+            </div>
+
+            <button id="menu-btn" aria-label="Open navigation menu" class="lg:hidden text-2xl text-white outline-none">
+                <i class="fas fa-bars-staggered"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu" class="fixed inset-0 z-[60] bg-[#07111f] flex flex-col items-center justify-center space-y-8 text-xl font-extrabold uppercase p-10 tracking-[0.24em]">
+        <button id="close-btn" aria-label="Close navigation menu" class="absolute top-8 right-8 text-4xl text-slate-500">&times;</button>
+        <a href="index.html" class="hover:text-cyan-300 transition">Home</a>
+        <a href="features.html" class="hover:text-cyan-300 transition">Features</a>
+        <a href="how-it-works.html" class="hover:text-cyan-300 transition">How it Works</a>
+        <a href="pricing.html" class="hover:text-cyan-300 transition">Pricing</a>
+        <a href="contact.html" class="hover:text-cyan-300 transition">Contact</a>
+        <a href="demo.html" class="home-btn-primary">Start Building</a>
+        <a href="login.html" class="home-btn-secondary">Login</a>
+    </div>
+
+    <!-- LOGIN SECTION -->
+    <section class="min-h-screen flex items-center justify-center pt-32 pb-20 relative overflow-hidden">
+        <!-- Animated BG Orbs -->
+        <div class="absolute -top-40 left-1/4 w-[600px] h-[600px] bg-indigo-500/10 rounded-full blur-[80px] -z-10 animate-pulse"></div>
+        <div class="absolute -bottom-40 right-1/4 w-[500px] h-[500px] bg-purple-500/10 rounded-full blur-[80px] -z-10 animate-pulse"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-cyan-400/5 rounded-full blur-[80px] -z-10"></div>
+
+        <div class="container max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+                <!-- LEFT: Branding Panel -->
+                <div class="hidden lg:block" data-aos="fade-right" data-aos-duration="1200">
+                    <div class="inline-flex items-center px-4 py-2 bg-indigo-500/10 border border-indigo-500/20 rounded-full text-indigo-400 text-xs font-bold uppercase tracking-widest mb-8">
+                        <span class="w-2 h-2 rounded-full bg-indigo-500 animate-pulse mr-3"></span> Secure Access Portal
+                    </div>
+                    <h1 class="text-5xl lg:text-6xl font-display font-extrabold mb-8 leading-tight">
+                        Welcome Back <br> <span class="text-gradient">Creator.</span>
+                    </h1>
+                    <p class="text-slate-400 text-lg mb-10 max-w-lg leading-relaxed">
+                        Access your AI video dashboard, manage projects, and scale your content pipeline with the power of neural synthesis.
+                    </p>
+
+                    <!-- Stats Row -->
+                    <div class="flex gap-10 mt-12">
+                        <div>
+                            <p class="text-3xl font-display font-extrabold text-indigo-400">10K+</p>
+                            <p class="text-slate-500 text-xs uppercase tracking-widest font-bold mt-2">Active Creators</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-display font-extrabold text-cyan-400">2M+</p>
+                            <p class="text-slate-500 text-xs uppercase tracking-widest font-bold mt-2">Videos Generated</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-display font-extrabold text-purple-400">99.8%</p>
+                            <p class="text-slate-500 text-xs uppercase tracking-widest font-bold mt-2">Uptime SLA</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT: Login Form -->
+                <div data-aos="fade-left" data-aos-duration="1200">
+                    <div class="glass p-10 md:p-14 rounded-[3rem] border-white/5 shadow-2xl relative overflow-hidden">
+                        <!-- Decorative glow -->
+                        <div class="absolute -top-20 -right-20 w-40 h-40 bg-indigo-500/20 rounded-full blur-3xl"></div>
+                        <div class="absolute -bottom-20 -left-20 w-40 h-40 bg-purple-500/15 rounded-full blur-3xl"></div>
+
+                        <div class="relative z-10">
+                            <div class="text-center mb-10">
+                                <div class="w-16 h-16 bg-gradient-to-tr from-indigo-500 to-cyan-400 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg shadow-indigo-500/30">
+                                    <i class="fas fa-shield-halved text-white text-2xl"></i>
+                                </div>
+                                <h2 class="text-3xl font-display font-extrabold mb-3">Sign In</h2>
+                                <p class="text-slate-500 text-sm">Access your GenAI Creator Studio</p>
+                            </div>
+
+                            <!-- Social Login -->
+                            <div class="grid grid-cols-2 gap-4 mb-8">
+                                <button id="google-login-btn" class="auth-social-btn flex items-center justify-center gap-3 py-4 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-indigo-500/30 transition-all duration-300 text-sm font-semibold group">
+                                    <i class="fab fa-google text-lg text-red-400 group-hover:scale-110 transition-transform"></i>
+                                    Google
+                                </button>
+                                <button id="github-login-btn" class="auth-social-btn flex items-center justify-center gap-3 py-4 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-indigo-500/30 transition-all duration-300 text-sm font-semibold group">
+                                    <i class="fab fa-github text-lg group-hover:scale-110 transition-transform"></i>
+                                    GitHub
+                                </button>
+                            </div>
+
+                            <!-- Divider -->
+                            <div class="flex items-center gap-4 mb-8">
+                                <div class="flex-1 h-px bg-white/10"></div>
+                                <span class="text-slate-600 text-xs uppercase font-bold tracking-widest">or continue with email</span>
+                                <div class="flex-1 h-px bg-white/10"></div>
+                            </div>
+
+                            <!-- Login Form -->
+                            <form id="login-form" class="space-y-6">
+                                <div>
+                                    <label for="login-email" class="block text-xs font-bold uppercase tracking-widest text-slate-400 mb-3">Email Address</label>
+                                    <div class="relative">
+                                        <i class="fas fa-envelope absolute left-5 top-1/2 -translate-y-1/2 text-slate-600"></i>
+                                        <input type="email" id="login-email" placeholder="creator@genai.com"
+                                            class="w-full bg-white/5 border border-white/10 rounded-2xl py-4 pl-14 pr-6 text-sm focus:outline-none focus:border-indigo-500/50 transition placeholder-slate-700">
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="flex justify-between items-center mb-3">
+                                        <label for="login-password" class="block text-xs font-bold uppercase tracking-widest text-slate-400">Password</label>
+                                        <a href="#" class="text-xs text-indigo-400 hover:text-indigo-300 transition font-semibold">Forgot Password?</a>
+                                    </div>
+                                    <div class="relative">
+                                        <i class="fas fa-lock absolute left-5 top-1/2 -translate-y-1/2 text-slate-600"></i>
+                                        <input type="password" id="login-password" placeholder="••••••••"
+                                            class="w-full bg-white/5 border border-white/10 rounded-2xl py-4 pl-14 pr-14 text-sm focus:outline-none focus:border-indigo-500/50 transition placeholder-slate-700">
+                                        <button type="button" id="toggle-login-password" class="absolute right-5 top-1/2 -translate-y-1/2 text-slate-600 hover:text-slate-400 transition">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <!-- Remember Me -->
+                                <div class="flex items-center gap-3">
+                                    <input type="checkbox" id="remember-me" class="w-4 h-4 rounded bg-white/5 border-white/10 accent-indigo-500">
+                                    <label for="remember-me" class="text-sm text-slate-400 cursor-pointer">Keep me signed in</label>
+                                </div>
+
+                                <button type="submit" id="login-submit-btn"
+                                    class="w-full btn-premium py-5 text-lg tracking-wide font-bold rounded-2xl group relative overflow-hidden">
+                                    <span class="relative z-10">Sign In to Dashboard <i class="fas fa-arrow-right ml-2 group-hover:translate-x-2 transition-transform"></i></span>
+                                </button>
+                            </form>
+
+                            <p class="text-center text-slate-500 text-sm mt-8">
+                                Don't have an account? <a href="signup.html" class="text-indigo-400 hover:text-indigo-300 font-bold transition">Create Account</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="pt-20 pb-12 border-t border-white/5 bg-[#050c16]">
+        <div class="container max-w-7xl mx-auto px-6">
+            <div class="grid gap-12 lg:grid-cols-[1.1fr_0.6fr_0.6fr_0.9fr] mb-16">
+                <div>
+                    <a href="index.html" class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-cyan-400 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-cyan-500/20">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <span class="text-2xl font-bold tracking-tight">Gen<span class="text-cyan-300">AI</span></span>
+                    </a>
+                    <p class="text-slate-400 max-w-md leading-relaxed">
+                        Premium AI avatar infrastructure for product launches, outbound campaigns and modern training systems.
+                    </p>
+                    <div class="flex gap-3 mt-6">
+                        <a href="#" aria-label="Twitter" class="home-social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn" class="home-social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram" class="home-social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h5 class="home-footer-title">Platform</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="index.html" class="hover:text-cyan-300 transition">Overview</a></li>
+                        <li><a href="features.html" class="hover:text-cyan-300 transition">Feature Stack</a></li>
+                        <li><a href="pricing.html" class="hover:text-cyan-300 transition">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="home-footer-title">Resources</h5>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="how-it-works.html" class="hover:text-cyan-300 transition">Workflow</a></li>
+                        <li><a href="demo.html" class="hover:text-cyan-300 transition">Live Demo</a></li>
+                        <li><a href="contact.html" class="hover:text-cyan-300 transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="home-footer-card">
+                    <h5 class="home-footer-title">Weekly Product Notes</h5>
+                    <p class="text-slate-400 text-sm leading-relaxed mt-3">
+                        Get updates on new avatar flows, automation layers and shipping improvements.
+                    </p>
+                    <form class="relative mt-6">
+                        <input type="email" placeholder="Your email"
+                            class="w-full bg-white/5 border border-white/10 rounded-full py-4 pl-5 pr-14 text-sm focus:outline-none focus:border-cyan-400/50 transition">
+                        <button aria-label="Submit email"
+                            class="absolute right-2 top-2 w-10 h-10 rounded-full bg-gradient-to-r from-cyan-400 to-indigo-500 flex items-center justify-center text-white shadow-lg shadow-cyan-500/20">
+                            <i class="fas fa-arrow-up-right-from-square"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row gap-4 md:items-center md:justify-between text-xs uppercase tracking-[0.28em] text-slate-600">
+                <p>&copy; 2026 GenAI Avatar Studio</p>
+                <p>Built for premium AI video production</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        AOS.init({ once: true });
+
+        // Toggle password visibility
+        const toggleLoginPwd = document.getElementById('toggle-login-password');
+        const loginPwdInput = document.getElementById('login-password');
+        if (toggleLoginPwd && loginPwdInput) {
+            toggleLoginPwd.addEventListener('click', () => {
+                const type = loginPwdInput.type === 'password' ? 'text' : 'password';
+                loginPwdInput.type = type;
+                toggleLoginPwd.querySelector('i').classList.toggle('fa-eye');
+                toggleLoginPwd.querySelector('i').classList.toggle('fa-eye-slash');
+            });
+        }
+
+        // Login form simulation
+        const loginForm = document.getElementById('login-form');
+        if (loginForm) {
+            loginForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const email = document.getElementById('login-email').value;
+                const password = document.getElementById('login-password').value;
+
+                if (!email || !password) {
+                    showToast('Please fill in all fields!', 'error');
+                    return;
+                }
+                if (!validateEmail(email)) {
+                    showToast('Please enter a valid email!', 'error');
+                    return;
+                }
+
+                const btn = document.getElementById('login-submit-btn');
+                btn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> Authenticating...';
+                btn.disabled = true;
+
+                setTimeout(() => {
+                    btn.innerHTML = '<i class="fas fa-check-circle mr-2"></i> Login Successful!';
+                    btn.classList.remove('from-indigo-500', 'to-purple-500');
+                    btn.style.background = 'linear-gradient(45deg, #22c55e, #10b981)';
+                    showToast('Welcome back! Redirecting to dashboard...', 'success');
+
+                    setTimeout(() => {
+                        window.location.href = 'index.html';
+                    }, 2000);
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+
+</html>
